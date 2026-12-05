@@ -176,16 +176,16 @@ cat/部署/release.sh
 消费方锁版本：
 
 ```sh
-pip install "git+https://github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
+pip install "git+ssh://git@github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
 ```
 
 ```swift
-.package(url: "https://github.com/lornally/teadog.git", from: "1.0.0")
+.package(url: "ssh://git@github.com/lornally/teadog.git", from: "1.0.0")
 ```
 
 ```ruby
 # Gemfile
-gem "cat", git: "https://github.com/lornally/teadog.git", tag: "1.0.2", glob: "cat/ruby/*.gemspec"
+gem "cat", git: "ssh://git@github.com/lornally/teadog.git", tag: "1.0.2", glob: "cat/ruby/*.gemspec"
 ```
 
 ## 6. 不要做

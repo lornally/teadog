@@ -24,13 +24,13 @@ cat 是 脑图 / md / 编辑器 / 待办 / 日记 / 便签 这类文本工具共
 
 ```sh
 # 直接拉取
-pip install "git+https://github.com/lornally/teadog.git#subdirectory=cat/python"
+pip install "git+ssh://git@github.com/lornally/teadog.git#subdirectory=cat/python"
 
 # 锁版本
-pip install "git+https://github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
+pip install "git+ssh://git@github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
 
-# SSH
-pip install "git+ssh://git@github.com/lornally/teadog.git#subdirectory=cat/python"
+# HTTPS（国内可能连不上）
+pip install "git+https://github.com/lornally/teadog.git#subdirectory=cat/python"
 
 # 本地开发（改 YAML 并重跑 build 后立即生效）
 git clone git@github.com:lornally/teadog.git ~/teadog
@@ -48,6 +48,8 @@ def svg_of(word):
     return 图标.get(name) if name else None
 ```
 
+示例默认用 SSH，需要先配好 GitHub 公钥；HTTPS 能通时也可用，国内常超时。
+
 不安装、裸 clone 也能用：`PYTHONPATH=~/teadog/cat/python`（不推荐，没有版本管理）。
 
 ## 3. Swift
@@ -57,7 +59,7 @@ def svg_of(word):
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/lornally/teadog.git", from: "1.0.0"),
+    .package(url: "ssh://git@github.com/lornally/teadog.git", from: "1.0.0"),
     // 本地开发：.package(path: "/Users/xxx/teadog")
 ],
 targets: [
@@ -85,7 +87,7 @@ tag 形如 `1.0.2`，最后一段是递增的构建号；SPM 用 `from: "1.0.0"`
 
 ```ruby
 # Gemfile
-gem "cat", git: "https://github.com/lornally/teadog.git", glob: "cat/ruby/*.gemspec"
+gem "cat", git: "ssh://git@github.com/lornally/teadog.git", glob: "cat/ruby/*.gemspec"
 # 本地开发：gem "cat", path: "/Users/xxx/teadog/cat/ruby"
 ```
 

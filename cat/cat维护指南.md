@@ -22,7 +22,7 @@ mm: 脑图
 图标名 → SVG，一对一；每个平台/主题一个文件。目前有：
 
 - `macos.yaml` —— 基础主题，Python/Ruby 数据从它生成，macOS 上的 Swift 也用它。
-- `ios.yaml` —— iOS 主题，iOS 上的 Swift 自动用它；目前内容与 `macos.yaml` 相同，按需替换。
+- `ios.yaml` —— iOS 主题，iOS 上的 Swift 自动用它；按 iPhone 小尺寸简化，见 2.4。
 
 还可以加 `macos-dark.yaml` 等。
 
@@ -108,7 +108,7 @@ mm: 脑图
 python3 cat/部署/检查ios图标.py
 ```
 
-结果可另存为 [ios图标检查.md](ios图标检查.md)。线间距脚本查不了，多图元/多子路径的图标要人工看。
+检查记录见 [12.5.ios图标检查.md](样例代码和设计log/12.5.ios图标检查.md)。线间距脚本查不了，多图元/多子路径的图标要人工看。
 
 ## 3. 语言包维护
 

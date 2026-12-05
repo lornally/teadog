@@ -20,21 +20,21 @@ cat 是 脑图 / md / 编辑器 / 待办 / 日记 / 便签 这类文本工具共
 
 ## 2. Python
 
-包在 `openlib/cat/python`，`#subdirectory` 不能少。
+包在 `cat/python`，`#subdirectory` 不能少。
 
 ```sh
 # 直接拉取
-pip install "git+https://github.com/lornally/keyios.git#subdirectory=openlib/cat/python"
+pip install "git+https://github.com/lornally/teadog.git#subdirectory=cat/python"
 
 # 锁版本
-pip install "git+https://github.com/lornally/keyios.git@1.0.2#subdirectory=openlib/cat/python"
+pip install "git+https://github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
 
 # SSH
-pip install "git+ssh://git@github.com/lornally/keyios.git#subdirectory=openlib/cat/python"
+pip install "git+ssh://git@github.com/lornally/teadog.git#subdirectory=cat/python"
 
 # 本地开发（改 YAML 并重跑 build 后立即生效）
-git clone git@github.com:lornally/keyios.git ~/keyios
-pip install -e ~/keyios/openlib/cat/python
+git clone git@github.com:lornally/teadog.git ~/teadog
+pip install -e ~/teadog/cat/python
 ```
 
 ```py
@@ -48,22 +48,22 @@ def svg_of(word):
     return 图标.get(name) if name else None
 ```
 
-不安装、裸 clone 也能用：`PYTHONPATH=~/keyios/openlib/cat/python`（不推荐，没有版本管理）。
+不安装、裸 clone 也能用：`PYTHONPATH=~/teadog/cat/python`（不推荐，没有版本管理）。
 
 ## 3. Swift
 
-包描述在**仓库根**的 `Package.swift`，product 名 `Cat`。本地路径按 clone 到 `/Users/xxx/keyios` 举例，`package:` 要对应 clone 目录名。
+包描述在**仓库根**的 `Package.swift`，product 名 `Cat`。本地路径按 clone 到 `/Users/xxx/teadog` 举例，`package:` 要对应 clone 目录名。
 
 ```swift
 // Package.swift
 dependencies: [
-    .package(url: "https://github.com/lornally/keyios.git", from: "1.0.0"),
-    // 本地开发：.package(path: "/Users/xxx/keyios")
+    .package(url: "https://github.com/lornally/teadog.git", from: "1.0.0"),
+    // 本地开发：.package(path: "/Users/xxx/teadog")
 ],
 targets: [
     .executableTarget(
         name: "MyApp",
-        dependencies: [.product(name: "Cat", package: "keyios")]
+        dependencies: [.product(name: "Cat", package: "teadog")]
     ),
 ]
 ```
@@ -85,8 +85,8 @@ tag 形如 `1.0.2`，最后一段是递增的构建号；SPM 用 `from: "1.0.0"`
 
 ```ruby
 # Gemfile
-gem "cat", git: "https://github.com/lornally/keyios.git", glob: "openlib/cat/ruby/*.gemspec"
-# 本地开发：gem "cat", path: "/Users/xxx/keyios/openlib/cat/ruby"
+gem "cat", git: "https://github.com/lornally/teadog.git", glob: "cat/ruby/*.gemspec"
+# 本地开发：gem "cat", path: "/Users/xxx/teadog/cat/ruby"
 ```
 
 ```ruby

@@ -2,8 +2,8 @@
 #
 # cat 库发版: 生成数据 → 算版本号 → 提交 → 打 tag → 推送.
 #
-#   openlib/cat/部署/release.sh
-#   openlib/cat/部署/release.sh --dry-run   只生成和改版本号, 不提交/打 tag/推送
+#   cat/部署/release.sh
+#   cat/部署/release.sh --dry-run   只生成和改版本号, 不提交/打 tag/推送
 #
 # 版本: 年.月.日 + 全局递增号, 如 26.12.5.138.
 # tag: 1.0.<递增号>, 如 1.0.138 (SPM 只认三段 semver).
@@ -21,7 +21,7 @@ case "${1:-}" in
     *) usage ;;
 esac
 
-root="$(cd "$(dirname "$0")/../../.." && pwd)"
+root="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$root"
 
 versions="$(python3 - <<'PY'
@@ -61,12 +61,12 @@ fi
 
 echo "==> 版本 $ver, tag $tag"
 echo "==> 生成数据"
-python3 openlib/cat/部署/build.py
+python3 cat/部署/build.py
 
 echo "==> 验证生成物"
 swift build
-PYTHONPATH=openlib/cat/python python3 -c 'import cat'
-ruby -Iopenlib/cat/ruby/lib -e 'require "cat"'
+PYTHONPATH=cat/python python3 -c 'import cat'
+ruby -Icat/ruby/lib -e 'require "cat"'
 
 echo "==> 改版本号"
 python3 - "$ver" <<'PY'
@@ -76,8 +76,8 @@ from pathlib import Path
 
 版本 = sys.argv[1]
 for 路径, 键 in [
-    (Path("openlib/cat/python/pyproject.toml"), "version"),
-    (Path("openlib/cat/ruby/cat.gemspec"), "spec.version"),
+    (Path("cat/python/pyproject.toml"), "version"),
+    (Path("cat/ruby/cat.gemspec"), "spec.version"),
 ]:
     文本 = 路径.read_text(encoding="utf-8")
     新, 次数 = re.subn(
@@ -91,8 +91,8 @@ for 路径, 键 in [
 PY
 
 echo "==> 暂存数据改动"
-git add -u openlib/cat/key.yaml openlib/cat/*.yaml openlib/cat/python openlib/cat/swift openlib/cat/ruby openlib/cat/图标清单.md
-git add -- openlib/cat/*.yaml  # 新增的主题 yaml 还没被跟踪
+git add -u cat/key.yaml cat/*.yaml cat/python cat/swift cat/ruby cat/图标清单.md
+git add -- cat/*.yaml  # 新增的主题 yaml 还没被跟踪
 
 if git diff --cached --quiet; then
     echo "没有可发的改动" >&2

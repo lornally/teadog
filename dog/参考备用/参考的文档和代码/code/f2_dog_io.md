@@ -1,6 +1,6 @@
 ## f2_dog_io
 
-> 规范单点: `git@github.com:lornally/keyios.git/openlib/dog/spec/格式.md` §5/§6. 本文只记实现 (Blood 适配/调用点); 切库后本模块变适配层.
+> 规范单点: `git@github.com:lornally/teadog.git/dog/spec/格式.md` §5/§6. 本文只记实现 (Blood 适配/调用点); 切库后本模块变适配层.
 
 ### 本源依据
 

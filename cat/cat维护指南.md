@@ -44,7 +44,7 @@ mm: 脑图
 ### 1.4 新增主题（以 macos-dark.yaml 为例）
 
 ```sh
-cp openlib/cat/macos.yaml openlib/cat/macos-dark.yaml
+cp cat/macos.yaml cat/macos-dark.yaml
 # 首行注释改成对应主题
 ```
 
@@ -101,7 +101,7 @@ mm: 脑图
   - 手写 `__init__.py`，生成 `_data.py`
   - 公开名：`关键词`、`图标`
 - Swift
-  - 包描述 `Package.swift` 在**仓库根**，target 指 `openlib/cat/swift/Sources/Cat`
+  - 包描述 `Package.swift` 在**仓库根**，target 指 `cat/swift/Sources/Cat`
   - 手写 `Cat.swift`，生成 `Data.swift`（macos/ios 两套图标，iOS 编译时自动选 ios）
   - 公开名：`keywords`、`icons`、`icon(for:)`
 - Ruby
@@ -133,7 +133,7 @@ ruby/
 
 ```sh
 python3 -m pip install pyyaml        # 只需一次
-python3 openlib/cat/部署/build.py   # 在仓库根执行
+python3 cat/部署/build.py   # 在仓库根执行
 ```
 
 生成并入库：
@@ -158,7 +158,7 @@ python3 openlib/cat/部署/build.py   # 在仓库根执行
 一条命令：
 
 ```sh
-openlib/cat/部署/release.sh
+cat/部署/release.sh
 ```
 
 版本自动算：年.月.日 + 全局递增号，如 `26.12.5.2`；tag 是 `1.0.2`，递增号放在 patch，Python/Ruby 的包版本用四段。
@@ -167,7 +167,7 @@ openlib/cat/部署/release.sh
 
 脚本只提交数据和版本号；build.py、文档等代码改动请先单独提交。
 
-只看会生成什么、不提交不推送：`openlib/cat/部署/release.sh --dry-run`。
+只看会生成什么、不提交不推送：`cat/部署/release.sh --dry-run`。
 
 前提：暂存区不能有别的改动。
 
@@ -176,16 +176,16 @@ openlib/cat/部署/release.sh
 消费方锁版本：
 
 ```sh
-pip install "git+https://github.com/lornally/keyios.git@1.0.2#subdirectory=openlib/cat/python"
+pip install "git+https://github.com/lornally/teadog.git@1.0.2#subdirectory=cat/python"
 ```
 
 ```swift
-.package(url: "https://github.com/lornally/keyios.git", from: "1.0.0")
+.package(url: "https://github.com/lornally/teadog.git", from: "1.0.0")
 ```
 
 ```ruby
 # Gemfile
-gem "cat", git: "https://github.com/lornally/keyios.git", tag: "1.0.2", glob: "openlib/cat/ruby/*.gemspec"
+gem "cat", git: "https://github.com/lornally/teadog.git", tag: "1.0.2", glob: "cat/ruby/*.gemspec"
 ```
 
 ## 6. 不要做

@@ -1,6 +1,6 @@
 ## s9text
 
-> 规范单点: `git@github.com:lornally/keyios.git/openlib/dog/spec/格式.md` §3.2/§3.6/§4. 本文只记 dot2 实现与调用点.
+> 规范单点: `git@github.com:lornally/teadog.git/dog/spec/格式.md` §3.2/§3.6/§4. 本文只记 dot2 实现与调用点.
 
 ### 本源依据
 

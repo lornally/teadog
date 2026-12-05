@@ -1,6 +1,6 @@
 """cat 多语言数据包生成器: key.yaml + 主题 yaml → python/swift/ruby 数据文件.
 
-用法: python3 openlib/cat/部署/build.py   (需要 pyyaml)
+用法: python3 cat/部署/build.py   (需要 pyyaml)
 生成物: python/cat/_data.py, swift/Sources/Cat/Data.swift, ruby/lib/cat/data.rb, 图标清单.md
 """
 

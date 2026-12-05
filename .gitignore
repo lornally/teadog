@@ -1,0 +1,15 @@
+# 构建产物
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcodeproj/
+buildServer.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

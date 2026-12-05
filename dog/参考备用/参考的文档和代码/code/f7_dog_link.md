@@ -1,6 +1,6 @@
 ## f7_dog_link
 
-> 规范单点: `git@github.com:lornally/keyios.git/openlib/dog/spec/格式.md` §3.6. 本文只记 dot2 实现与调用点 (bookmark/父链接同步等 app 行为).
+> 规范单点: `git@github.com:lornally/teadog.git/dog/spec/格式.md` §3.6. 本文只记 dot2 实现与调用点 (bookmark/父链接同步等 app 行为).
 
 ### 本源依据
 

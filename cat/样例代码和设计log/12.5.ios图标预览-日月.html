@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><style>
+body{margin:0;background:#000;color:#ddd;font:14px -apple-system,"PingFang SC",sans-serif;padding:24px}
+h1{font-size:18px;margin:0 0 6px;color:#fff}
+.sub{color:#999;font-size:12px;margin-bottom:18px;line-height:1.6}
+.row{display:flex;gap:18px}
+.card{background:#111;border-radius:12px;padding:16px;text-align:center;flex:1}
+.label{font-size:12px;color:#aaa;margin-bottom:8px}
+.big{height:140px;display:flex;align-items:center;justify-content:center}
+.small{margin-top:10px;height:24px}
+</style>
+<h1>日月：月牙修正</h1>
+<div class="sub">批次 C 的月牙路径第二段圆弧半径 4，小于弦长一半 5.5，SVG 把两端缩成零面积，所以只剩日。<br>改成单条“外弧 + 内弧”的月牙路径后，日月都在。</div>
+<div class="row"><div class="card"><div class="label">原图（macOS 版）</div><div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 7 138 108" width="120" height="120" role="img" aria-label="日月">
+  <defs>
+    <linearGradient id="sunFill" x1="14" y1="30" x2="59" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="moonFill" x1="72" y1="26" x2="134" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <mask id="moonCut">
+      <rect x="0" y="0" width="138" height="128" fill="black"/>
+      <circle cx="105" cy="62" r="33" fill="white"/>
+      <circle cx="91" cy="52" r="33" fill="black"/>
+    </mask>
+  </defs>
+  <path d="M36 8v13M36 84v13M0 53h13M59 53h13M12 29l9 9M51 68l9 9M12 77l9-9M51 38l9-9" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="36" cy="53" r="23" fill="url(#sunFill)"/>
+  <circle cx="105" cy="62" r="33" fill="url(#moonFill)" mask="url(#moonCut)"/>
+</svg></div><div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 7 138 108" width="20" height="20" role="img" aria-label="日月">
+  <defs>
+    <linearGradient id="sunFill" x1="14" y1="30" x2="59" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="moonFill" x1="72" y1="26" x2="134" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <mask id="moonCut">
+      <rect x="0" y="0" width="138" height="128" fill="black"/>
+      <circle cx="105" cy="62" r="33" fill="white"/>
+      <circle cx="91" cy="52" r="33" fill="black"/>
+    </mask>
+  </defs>
+  <path d="M36 8v13M36 84v13M0 53h13M59 53h13M12 29l9 9M51 68l9 9M12 77l9-9M51 38l9-9" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="36" cy="53" r="23" fill="url(#sunFill)"/>
+  <circle cx="105" cy="62" r="33" fill="url(#moonFill)" mask="url(#moonCut)"/>
+</svg></div></div><div class="card"><div class="label">上一版（批次 C，只有日）</div><div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="120" height="120" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M17 6.5a5.5 5.5 0 1 0 0 11a4 4 0 1 1 0-11z" fill="#8B5CF6"/></svg></div><div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M17 6.5a5.5 5.5 0 1 0 0 11a4 4 0 1 1 0-11z" fill="#8B5CF6"/></svg></div></div><div class="card"><div class="label">修正后（日月）</div><div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="120" height="120" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M20.1786 7.5115A5.5 5.5 0 1 0 20.1786 16.4885A4.5 4.5 0 0 1 20.1786 7.5115Z" fill="#8B5CF6"/></svg></div><div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M20.1786 7.5115A5.5 5.5 0 1 0 20.1786 16.4885A4.5 4.5 0 0 1 20.1786 7.5115Z" fill="#8B5CF6"/></svg></div></div></div>

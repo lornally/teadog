@@ -1702,7 +1702,7 @@ let _iosIcons: [String: String] = [
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 24 24"><g fill="none" stroke="#96CEB4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" data-swindex="0"><path d="M12 4a1 1 0 1 0 2 0a1 1 0 1 0-2 0M4 17l5 1l.75-1.5M15 21v-4l-4-3l1-6"></path><path d="M7 12V9l5-1l3 3l3 1"></path></g></svg>
 """#,
     "日月": #"""
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M17 6.5a5.5 5.5 0 1 0 0 11a4 4 0 1 1 0-11z" fill="#8B5CF6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M20.1786 7.5115A5.5 5.5 0 1 0 20.1786 16.4885A4.5 4.5 0 0 1 20.1786 7.5115Z" fill="#8B5CF6"/></svg>
 """#,
     "马桶": #"""
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="马桶"><rect x="6" y="3" width="12" height="6" rx="1.5" fill="#BAE6FD"/><path d="M5 11h14c0 5-3 8-7 8s-7-3-7-8z" fill="#38BDF8"/><path d="M5 11h14" stroke="#E0F2FE" stroke-width="2.2" stroke-linecap="round"/><path d="M7 19h10l-2 3H9z" fill="#0284C7"/></svg>

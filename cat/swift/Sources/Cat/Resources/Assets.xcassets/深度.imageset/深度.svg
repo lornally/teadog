@@ -1,0 +1,6 @@
+<svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="深度"><g data-ios-scale="0.214286" transform="translate(-1.7143 -1.7143) scale(0.214286)">
+  <path d="M64 12l47 27l-47 27l-47-27z" fill="#93C5FD"/>
+  <path d="M17 39v30l47 27l47-27V39L64 66z" fill="#2563EB"/>
+  <path d="M17 69l47 27l47-27M64 66v30" fill="none" stroke="#DBEAFE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 99h56" stroke="#1E40AF" stroke-width="10" stroke-linecap="round"/>
+</g></svg>

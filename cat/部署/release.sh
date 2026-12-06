@@ -92,7 +92,7 @@ PY
 
 echo "==> 暂存数据改动"
 git add -u cat/key.yaml cat/*.yaml cat/python cat/swift cat/ruby cat/图标清单.md
-git add -- cat/*.yaml  # 新增的主题 yaml 还没被跟踪
+git add -- cat/*.yaml cat/swift/Sources/Cat/Resources  # 新主题 yaml / 新图标资源还没被跟踪
 
 if git diff --cached --quiet; then
     echo "没有可发的改动" >&2

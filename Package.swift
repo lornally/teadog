@@ -4,5 +4,9 @@ import PackageDescription
 let package = Package(
     name: "Cat",
     products: [.library(name: "Cat", targets: ["Cat"])],
-    targets: [.target(name: "Cat", path: "cat/swift/Sources/Cat")]
+    targets: [.target(
+        name: "Cat",
+        path: "cat/swift/Sources/Cat",
+        resources: [.process("Resources")]
+    )]
 )

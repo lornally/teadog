@@ -1,0 +1,5 @@
+<svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="配置"><g data-ios-scale="0.187500" transform="translate(0.0000 0.0000) scale(0.187500)">
+  <circle cx="64" cy="64" r="24" fill="#94A3B8"/>
+  <circle cx="64" cy="64" r="12" fill="#F8FAFC"/>
+  <path d="M64 10v16M64 102v16M10 64h16M102 64h16M26 26l11 11M91 91l11 11M26 102l11-11M91 37l11-11" stroke="#64748B" stroke-width="11" stroke-linecap="round"/>
+</g></svg>

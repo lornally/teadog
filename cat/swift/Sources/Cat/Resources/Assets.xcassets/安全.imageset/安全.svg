@@ -1,0 +1,5 @@
+<svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="安全"><g data-ios-scale="0.187500" transform="translate(0.0000 0.0000) scale(0.187500)">
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="#22C55E"/>
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="none" stroke="#166534" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M48 64l10 12l22-24" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

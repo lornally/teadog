@@ -1,0 +1,6 @@
+<svg viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="数据"><g data-ios-scale="0.206897" transform="translate(-1.2414 -1.2414) scale(0.206897)">
+  <ellipse cx="64" cy="25" rx="44" ry="17" fill="#38BDF8"/>
+  <path d="M20 25v56c0 10 20 18 44 18s44-8 44-18V25" fill="#0EA5E9"/>
+  <path d="M20 52c0 10 20 18 44 18s44-8 44-18M20 79c0 10 20 18 44 18s44-8 44-18" fill="none" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M38 107h52" stroke="#0369A1" stroke-width="10" stroke-linecap="round"/>
+</g></svg>

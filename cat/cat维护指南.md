@@ -123,7 +123,8 @@ python3 cat/部署/检查ios图标.py
 - Swift
   - 包描述 `Package.swift` 在**仓库根**，target 指 `cat/swift/Sources/Cat`
   - 手写 `Cat.swift`，生成 `Data.swift`（macos/ios 两套图标，iOS 编译时自动选 ios）
-  - 公开名：`keywords`、`icons`、`icon(for:)`
+  - 生成 `Resources/Assets.xcassets`（ios.yaml 导出的 asset catalog）
+  - 公开名：`keywords`、`icons`、`icon(for:)`、`CatAssets.bundle`
 - Ruby
   - 包描述 `ruby/cat.gemspec`
   - 手写 `ruby/lib/cat.rb`，生成 `ruby/lib/cat/data.rb`
@@ -160,6 +161,7 @@ python3 cat/部署/build.py   # 在仓库根执行
 
 - `python/cat/_data.py` —— Python 数据
 - `swift/Sources/Cat/Data.swift` —— Swift 数据（macos + ios）
+- `swift/Sources/Cat/Resources/Assets.xcassets` —— iOS 图标资源（每个图标一个 imageset）
 - `ruby/lib/cat/data.rb` —— Ruby 数据
 - `图标清单.md` —— 完整图标/关键词对照表
 
@@ -210,7 +212,7 @@ gem "cat", git: "ssh://git@github.com/lornally/teadog.git", tag: "1.0.2", glob: 
 
 ## 6. 不要做
 
-- 不要手改 `_data.py` / `Data.swift` / `data.rb` / `图标清单.md`。
+- 不要手改 `_data.py` / `Data.swift` / `data.rb` / `图标清单.md` / `Resources/Assets.xcassets`。
 - 不要改 Python 公开名 `关键词` / `图标`，不要改 Swift 的 `keywords` / `icons` / `icon(for:)`，不要改 Ruby 的 `Cat::KEYWORDS` / `Cat::ICONS` / `Cat.svg`；因为消费方已依赖。
 - 不要在 SVG 里写字体指定（`font-family` / `font-face` / `font:`）；不能假定用户系统有该字体。
 - `key.yaml` 和主题 yaml 的增删改要公告。

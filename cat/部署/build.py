@@ -1,12 +1,15 @@
 """cat 多语言数据包生成器: key.yaml + 主题 yaml → python/swift/ruby 数据文件.
 
 用法: python3 cat/部署/build.py   (需要 pyyaml)
-生成物: python/cat/_data.py, swift/Sources/Cat/Data.swift, ruby/lib/cat/data.rb, 图标清单.md
+生成物: python/cat/_data.py, swift/Sources/Cat/Data.swift, ruby/lib/cat/data.rb,
+        swift/Sources/Cat/Resources/Assets.xcassets, 图标清单.md
 """
 
 import os
 
 import yaml
+
+from export_assets import 写资源
 
 
 _根 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -179,4 +182,5 @@ if __name__ == "__main__":
     写python(关键词表, 基础图标表)
     写swift(关键词表, 主题表)
     写ruby(关键词表, 基础图标表)
+    写资源(主题表[_iOS主题])
     写清单(关键词表, 基础图标表)

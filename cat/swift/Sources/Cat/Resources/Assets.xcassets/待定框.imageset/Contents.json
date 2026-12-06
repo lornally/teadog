@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "待定框.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true
+  }
+}

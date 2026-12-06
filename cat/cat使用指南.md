@@ -81,6 +81,13 @@ icon(for: "脑图")                     // 按图标名取 SVG，不按关键词
 
 iOS 目标编译时 `icons` 自动取 `ios.yaml`，macOS 取 `macos.yaml`，调用方不用传平台。
 
+Swift 包同时带一份由 `ios.yaml` 导出的 asset catalog，iOS 可直接取图，不用自己渲染 SVG：
+
+```swift
+import SwiftUI
+Image("脑图", bundle: CatAssets.bundle)
+```
+
 tag 形如 `1.0.2`，最后一段是递增的构建号；SPM 用 `from: "1.0.0"` 会自动取到最新构建。
 
 ## 4. Ruby

@@ -258,7 +258,7 @@ test: |-
 风险: |-
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="风险"><path d="M12 3L22 21H2z" fill="#FB923C" stroke="#7F1D1D" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 8v6" stroke="#7F1D1D" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.4" fill="#7F1D1D"/></svg>
 回归: |-
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="回归"><path d="M4 5v10c0 3 2.4 5 5 5h7" fill="none" stroke="#FF6B6B" stroke-width="2.6" stroke-linecap="round"/><path d="M13 17l3 3l-3 3" fill="none" stroke="#FF6B6B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="回归"><ellipse cx="12" cy="12" rx="9" ry="7" fill="none" stroke="#FF6B6B" stroke-width="2.4"/><path d="M16.5 5.5l3.5 1l-2 3" fill="none" stroke="#FF6B6B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12.5l3 3l5-6" fill="none" stroke="#22C55E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 开发: |-
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="开发"><path d="M8 6L3 12L8 18" fill="none" stroke="#60A5FA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 6l5 6l-5 6" fill="none" stroke="#A78BFA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 4L10 20" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round"/></svg>
 测试: |-

@@ -1,0 +1,18 @@
+cat的维护
+  人类维护
+    todokey.yaml 11
+      待办一对多关系
+      格式由dog定义
+    key.yaml 22
+      非待办/待办框的其他关键字的图标关系
+  cat自动生成
+    todo.yaml 22
+      待办关键字到svg的关系
+      待办框关键字到svg的关系
+      根据todokey.html生成
+    dogkey.yaml 11
+      给dog用的图标关键字的列表, 不必有svg
+  需要传给dog 11
+    todokey.yaml
+    dogkey.yaml
+  cat的编译生成程序使用 22

@@ -1,0 +1,380 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>iOS 图标预览 · 批次 C：中等复杂度图标重画</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#000; color:#ddd; font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; padding:22px; }
+  h1 { font-size:18px; margin:0 0 4px; color:#fff; }
+  .sub { color:#9a9a9a; font-size:12px; margin-bottom:14px; line-height:1.6; }
+  .bar { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; color:#9a9a9a; font-size:12px; }
+  .grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }
+  .card { background:#111; border-radius:12px; padding:10px; }
+  .title { font-weight:600; color:#fff; margin-bottom:6px; }
+  .pair { display:flex; gap:8px; }
+  .side { flex:1; min-width:0; text-align:center; }
+  .label { font-size:10px; color:#777; margin-bottom:2px; }
+  .new .label { color:#8fd6b0; }
+  .big { display:flex; align-items:center; justify-content:center; height:72px; }
+  .big svg { width:60px; height:60px; }
+  .small { margin-top:5px; height:22px; }
+  .small svg { width:20px; height:20px; }
+  .tag { font-size:10px; color:#8f8f8f; margin-top:4px; line-height:1.3; }
+  .new .tag { color:#8fd6b0; }
+  label { cursor:pointer; user-select:none; }
+  body.light { background:#fff; color:#222; }
+  body.light .card { background:#f4f4f5; }
+  body.light .title { color:#111; }
+  body.light .tag { color:#777; }
+  body.light .label { color:#777; }
+  body.light .new .label { color:#18794e; }
+  body.light .new .tag { color:#18794e; }
+  body.light h1 { color:#111; }
+  body.light .sub, body.light .bar { color:#666; }
+</style>
+<div class="bar">
+  <div>上排 60px · 下排 20px（约 11pt @2x）</div>
+  <label><input type="checkbox" id="light"> 白底</label>
+</div>
+<h1>iOS 图标预览 · 批次 C：中等复杂度图标重画</h1>
+<div class="sub">
+  旧图取改前快照，新图取当前 ios.yaml。黑底是 iPhone 实际背景。<br>
+  改后指标：24×24 viewBox、≤6 图元、≤24 条 path 命令、线宽/细节 ≥2。
+</div>
+<div class="grid">
+    <div class="card">
+      <div class="title">日月</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 7 138 108" width="138" height="108" role="img" aria-label="日月">
+  <defs>
+    <linearGradient id="sunFill" x1="14" y1="30" x2="59" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="moonFill" x1="72" y1="26" x2="134" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <mask id="moonCut">
+      <rect x="0" y="0" width="138" height="128" fill="black"/>
+      <circle cx="105" cy="62" r="33" fill="white"/>
+      <circle cx="91" cy="52" r="33" fill="black"/>
+    </mask>
+  </defs>
+  <path d="M36 8v13M36 84v13M0 53h13M59 53h13M12 29l9 9M51 68l9 9M12 77l9-9M51 38l9-9" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="36" cy="53" r="23" fill="url(#sunFill)"/>
+  <circle cx="105" cy="62" r="33" fill="url(#moonFill)" mask="url(#moonCut)"/>
+</svg></div>
+          <div class="tag">16 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 7 138 108" width="138" height="108" role="img" aria-label="日月">
+  <defs>
+    <linearGradient id="sunFill" x1="14" y1="30" x2="59" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="moonFill" x1="72" y1="26" x2="134" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <mask id="moonCut">
+      <rect x="0" y="0" width="138" height="128" fill="black"/>
+      <circle cx="105" cy="62" r="33" fill="white"/>
+      <circle cx="91" cy="52" r="33" fill="black"/>
+    </mask>
+  </defs>
+  <path d="M36 8v13M36 84v13M0 53h13M59 53h13M12 29l9 9M51 68l9 9M12 77l9-9M51 38l9-9" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="36" cy="53" r="23" fill="url(#sunFill)"/>
+  <circle cx="105" cy="62" r="33" fill="url(#moonFill)" mask="url(#moonCut)"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M17 6.5a5.5 5.5 0 1 0 0 11a4 4 0 1 1 0-11z" fill="#8B5CF6"/></svg></div>
+          <div class="tag">14 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="日月"><circle cx="6" cy="12" r="3.5" fill="#F59E0B"/><path d="M6 3v1.5M6 19.5V21M1 12h1.5M2.5 8.5l1 1M2.5 15.5l1-1" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/><path d="M17 6.5a5.5 5.5 0 1 0 0 11a4 4 0 1 1 0-11z" fill="#8B5CF6"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">饭碗</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 11 114 106" width="114" height="106" role="img" aria-label="饭碗">
+  <path d="M33 20c-7 9 8 15 0 25" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M59 15c-8 10 9 18 0 30" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M85 20c-7 9 8 15 0 25" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M20 62c4-15 23-25 44-25s40 10 44 25z" fill="#FFFFFF"/>
+  <path d="M16 62h96c-3 31-22 50-48 50S19 93 16 62z" fill="#FB923C"/>
+  <path d="M20 62h88" stroke="#EA580C" stroke-width="9" stroke-linecap="round"/>
+  <path d="M31 91c17 10 49 10 66 0" fill="none" stroke="#FED7AA" stroke-width="8" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">19 命令<br>7 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 11 114 106" width="114" height="106" role="img" aria-label="饭碗">
+  <path d="M33 20c-7 9 8 15 0 25" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M59 15c-8 10 9 18 0 30" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M85 20c-7 9 8 15 0 25" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M20 62c4-15 23-25 44-25s40 10 44 25z" fill="#FFFFFF"/>
+  <path d="M16 62h96c-3 31-22 50-48 50S19 93 16 62z" fill="#FB923C"/>
+  <path d="M20 62h88" stroke="#EA580C" stroke-width="9" stroke-linecap="round"/>
+  <path d="M31 91c17 10 49 10 66 0" fill="none" stroke="#FED7AA" stroke-width="8" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="饭碗"><path d="M3 11h18c0 6-4 9-9 9s-9-3-9-9z" fill="#FB923C"/><path d="M6 11c0-3 2.5-5 6-5s6 2 6 5z" fill="#F8FAFC"/><path d="M3 11h18" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+          <div class="tag">11 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="饭碗"><path d="M3 11h18c0 6-4 9-9 9s-9-3-9-9z" fill="#FB923C"/><path d="M6 11c0-3 2.5-5 6-5s6 2 6 5z" fill="#F8FAFC"/><path d="M3 11h18" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">脑图</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脑图">
+  <path d="M46 64C40 64 42 31 36 31M46 64C40 64 42 97 36 97M82 64C88 64 86 31 92 31M82 64C88 64 86 97 92 97" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="46" y="52" width="36" height="24" rx="7" fill="#60A5FA"/>
+  <rect x="8" y="20" width="28" height="22" rx="6" fill="#22C55E"/>
+  <rect x="8" y="86" width="28" height="22" rx="6" fill="#F97316"/>
+  <rect x="92" y="20" width="28" height="22" rx="6" fill="#A78BFA"/>
+  <rect x="92" y="86" width="28" height="22" rx="6" fill="#14B8A6"/>
+  <path d="M58 64h12M18 31h8M18 97h8M102 31h8M102 97h8" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">18 命令<br>7 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脑图">
+  <path d="M46 64C40 64 42 31 36 31M46 64C40 64 42 97 36 97M82 64C88 64 86 31 92 31M82 64C88 64 86 97 92 97" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="46" y="52" width="36" height="24" rx="7" fill="#60A5FA"/>
+  <rect x="8" y="20" width="28" height="22" rx="6" fill="#22C55E"/>
+  <rect x="8" y="86" width="28" height="22" rx="6" fill="#F97316"/>
+  <rect x="92" y="20" width="28" height="22" rx="6" fill="#A78BFA"/>
+  <rect x="92" y="86" width="28" height="22" rx="6" fill="#14B8A6"/>
+  <path d="M58 64h12M18 31h8M18 97h8M102 31h8M102 97h8" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="脑图"><path d="M9 9L7 7M15 9l2-2M9 15l-2 2M15 15l2 2" fill="none" stroke="#BDBDC3" stroke-width="2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#60A5FA"/><rect x="2" y="2" width="5" height="5" rx="1.5" fill="#22C55E"/><rect x="17" y="2" width="5" height="5" rx="1.5" fill="#A78BFA"/><rect x="2" y="17" width="5" height="5" rx="1.5" fill="#F97316"/><rect x="17" y="17" width="5" height="5" rx="1.5" fill="#14B8A6"/></svg></div>
+          <div class="tag">8 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="脑图"><path d="M9 9L7 7M15 9l2-2M9 15l-2 2M15 15l2 2" fill="none" stroke="#BDBDC3" stroke-width="2" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="#60A5FA"/><rect x="2" y="2" width="5" height="5" rx="1.5" fill="#22C55E"/><rect x="17" y="2" width="5" height="5" rx="1.5" fill="#A78BFA"/><rect x="2" y="17" width="5" height="5" rx="1.5" fill="#F97316"/><rect x="17" y="17" width="5" height="5" rx="1.5" fill="#14B8A6"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">风险</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8 116 108" width="116" height="108" role="img" aria-label="风险">
+  <defs>
+    <linearGradient id="riskFill" x1="24" y1="18" x2="104" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset=".54" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 12L122 112H6Z" fill="url(#riskFill)"/>
+  <path d="M64 12L122 112H6Z" fill="none" stroke="#7F1D1D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M64 43v34" stroke="#7F1D1D" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="64" cy="94" r="7" fill="#7F1D1D"/>
+</svg></div>
+          <div class="tag">10 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8 116 108" width="116" height="108" role="img" aria-label="风险">
+  <defs>
+    <linearGradient id="riskFill" x1="24" y1="18" x2="104" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset=".54" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 12L122 112H6Z" fill="url(#riskFill)"/>
+  <path d="M64 12L122 112H6Z" fill="none" stroke="#7F1D1D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M64 43v34" stroke="#7F1D1D" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="64" cy="94" r="7" fill="#7F1D1D"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="风险"><path d="M12 3L22 21H2z" fill="#FB923C" stroke="#7F1D1D" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 8v6" stroke="#7F1D1D" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.4" fill="#7F1D1D"/></svg></div>
+          <div class="tag">6 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="风险"><path d="M12 3L22 21H2z" fill="#FB923C" stroke="#7F1D1D" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 8v6" stroke="#7F1D1D" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17.5" r="1.4" fill="#7F1D1D"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">测试</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 9 108 121" width="108" height="121" role="img" aria-label="测试">
+  <defs>
+    <linearGradient id="testLiquid" x1="30" y1="80" x2="100" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <path d="M42 14h44" stroke="#94A3B8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M52 18v34L14 106c-6 10 2 20 14 20h72c12 0 20-10 14-20L76 52V18" fill="#ECFEFF" fill-opacity=".18" stroke="#94A3B8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M24 88h80l12 20c5 9-3 18-15 18H27c-12 0-20-9-15-18z" fill="url(#testLiquid)" stroke="none"/>
+  <path d="M27 88c14-10 30 9 48-1c12-7 21-3 29 2" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+  <circle cx="82" cy="43" r="8" fill="#A7F3D0" stroke="#0F766E" stroke-width="5"/>
+  <circle cx="99" cy="63" r="6" fill="#BAE6FD" stroke="#0284C7" stroke-width="5"/>
+</svg></div>
+          <div class="tag">20 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 9 108 121" width="108" height="121" role="img" aria-label="测试">
+  <defs>
+    <linearGradient id="testLiquid" x1="30" y1="80" x2="100" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <path d="M42 14h44" stroke="#94A3B8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M52 18v34L14 106c-6 10 2 20 14 20h72c12 0 20-10 14-20L76 52V18" fill="#ECFEFF" fill-opacity=".18" stroke="#94A3B8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M24 88h80l12 20c5 9-3 18-15 18H27c-12 0-20-9-15-18z" fill="url(#testLiquid)" stroke="none"/>
+  <path d="M27 88c14-10 30 9 48-1c12-7 21-3 29 2" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+  <circle cx="82" cy="43" r="8" fill="#A7F3D0" stroke="#0F766E" stroke-width="5"/>
+  <circle cx="99" cy="63" r="6" fill="#BAE6FD" stroke="#0284C7" stroke-width="5"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="测试"><path d="M9 3h6v5l4.5 8.5a3 3 0 0 1-2.6 4.5H7.1a3 3 0 0 1-2.6-4.5L9 8z" fill="#ECFEFF" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/><path d="M6.8 16.5h10.4l1.5 2.8a2 2 0 0 1-1.8 2.7H7.1a2 2 0 0 1-1.8-2.7z" fill="#22D3EE"/><path d="M8.5 3h7" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="tag">18 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="测试"><path d="M9 3h6v5l4.5 8.5a3 3 0 0 1-2.6 4.5H7.1a3 3 0 0 1-2.6-4.5L9 8z" fill="#ECFEFF" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/><path d="M6.8 16.5h10.4l1.5 2.8a2 2 0 0 1-1.8 2.7H7.1a2 2 0 0 1-1.8-2.7z" fill="#22D3EE"/><path d="M8.5 3h7" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">代码审查</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="代码审查">
+  <path d="M10 64c13-24 32-38 54-38s41 14 54 38c-13 24-32 38-54 38S23 88 10 64z" fill="#DBEAFE"/>
+  <circle cx="64" cy="64" r="22" fill="#2563EB"/>
+  <circle cx="64" cy="64" r="10" fill="#1E3A5F"/>
+  <circle cx="58" cy="58" r="5" fill="#FFFFFF"/>
+  <path d="M40 28l-12 12M88 28l12 12" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">10 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="代码审查">
+  <path d="M10 64c13-24 32-38 54-38s41 14 54 38c-13 24-32 38-54 38S23 88 10 64z" fill="#DBEAFE"/>
+  <circle cx="64" cy="64" r="22" fill="#2563EB"/>
+  <circle cx="64" cy="64" r="10" fill="#1E3A5F"/>
+  <circle cx="58" cy="58" r="5" fill="#FFFFFF"/>
+  <path d="M40 28l-12 12M88 28l12 12" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="代码审查"><path d="M2 12c3-5 6.5-7 10-7s7 2 10 7c-3 5-6.5 7-10 7S5 17 2 12z" fill="#DBEAFE"/><circle cx="12" cy="12" r="4.5" fill="#2563EB"/><circle cx="12" cy="12" r="2.3" fill="#1E3A5F"/><circle cx="10.5" cy="10.5" r="1.1" fill="#FFFFFF"/><path d="M5 5L3 3M19 5l2-2" stroke="#F97316" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+          <div class="tag">10 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="代码审查"><path d="M2 12c3-5 6.5-7 10-7s7 2 10 7c-3 5-6.5 7-10 7S5 17 2 12z" fill="#DBEAFE"/><circle cx="12" cy="12" r="4.5" fill="#2563EB"/><circle cx="12" cy="12" r="2.3" fill="#1E3A5F"/><circle cx="10.5" cy="10.5" r="1.1" fill="#FFFFFF"/><path d="M5 5L3 3M19 5l2-2" stroke="#F97316" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">性能</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="性能">
+  <path d="M20 100a52 52 0 1 1 88 0" fill="none" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 64l20-30" stroke="#EF4444" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="8" fill="#334155"/>
+  <circle cx="34" cy="92" r="5" fill="#22C55E"/>
+  <circle cx="64" cy="28" r="5" fill="#F59E0B"/>
+  <circle cx="94" cy="92" r="5" fill="#EF4444"/>
+</svg></div>
+          <div class="tag">4 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="性能">
+  <path d="M20 100a52 52 0 1 1 88 0" fill="none" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 64l20-30" stroke="#EF4444" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="8" fill="#334155"/>
+  <circle cx="34" cy="92" r="5" fill="#22C55E"/>
+  <circle cx="64" cy="28" r="5" fill="#F59E0B"/>
+  <circle cx="94" cy="92" r="5" fill="#EF4444"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="性能"><path d="M4 18a8 8 0 0 1 16 0" fill="none" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/><path d="M12 18l5-7" stroke="#EF4444" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="18" r="2.2" fill="#EDEDF0"/></svg></div>
+          <div class="tag">4 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="性能"><path d="M4 18a8 8 0 0 1 16 0" fill="none" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round"/><path d="M12 18l5-7" stroke="#EF4444" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="18" r="2.2" fill="#EDEDF0"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">数据流</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="数据流">
+  <path d="M24 24h80l-20 40l20 40H24l20-40z" fill="#8B5CF6" opacity=".8"/>
+  <path d="M24 24h80l-20 40l20 40H24l20-40z" fill="none" stroke="#5B21B6" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M44 52h40M44 64h32M44 76h24" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">20 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="数据流">
+  <path d="M24 24h80l-20 40l20 40H24l20-40z" fill="#8B5CF6" opacity=".8"/>
+  <path d="M24 24h80l-20 40l20 40H24l20-40z" fill="none" stroke="#5B21B6" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M44 52h40M44 64h32M44 76h24" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="数据流"><path d="M2 12l4-7h12l4 7l-4 7H6z" fill="#8B5CF6"/><path d="M8 8h8M8 12h8M8 16h8" stroke="#EDEDF0" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="tag">13 命令<br>2 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="数据流"><path d="M2 12l4-7h12l4 7l-4 7H6z" fill="#8B5CF6"/><path d="M8 8h8M8 12h8M8 16h8" stroke="#EDEDF0" stroke-width="2" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">项目</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 116 112" width="116" height="112" role="img" aria-label="项目">
+  <defs>
+    <linearGradient id="routeH" x1="16" y1="104" x2="98" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset=".5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 104H82C105 104 105 72 82 72H49C26 72 26 40 49 40H91C111 40 111 24 98 24" fill="none" stroke="url(#routeH)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="104" r="8" fill="#16A34A"/>
+  <circle cx="98" cy="24" r="24" fill="#FF6B6B"/>
+  <circle cx="98" cy="24" r="12" fill="#FFFFFF"/>
+  <circle cx="98" cy="24" r="5" fill="#E11D48"/>
+</svg></div>
+          <div class="tag">7 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 116 112" width="116" height="112" role="img" aria-label="项目">
+  <defs>
+    <linearGradient id="routeH" x1="16" y1="104" x2="98" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset=".5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 104H82C105 104 105 72 82 72H49C26 72 26 40 49 40H91C111 40 111 24 98 24" fill="none" stroke="url(#routeH)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="104" r="8" fill="#16A34A"/>
+  <circle cx="98" cy="24" r="24" fill="#FF6B6B"/>
+  <circle cx="98" cy="24" r="12" fill="#FFFFFF"/>
+  <circle cx="98" cy="24" r="5" fill="#E11D48"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="项目"><path d="M4 20h10c4 0 4-6 0-6H8c-4 0-4-6 0-6h10" fill="none" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="20" r="2" fill="#22C55E"/><circle cx="18" cy="8" r="3.5" fill="#FF6B6B"/><circle cx="18" cy="8" r="1.6" fill="#FFFFFF"/></svg></div>
+          <div class="tag">6 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="项目"><path d="M4 20h10c4 0 4-6 0-6H8c-4 0-4-6 0-6h10" fill="none" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="20" r="2" fill="#22C55E"/><circle cx="18" cy="8" r="3.5" fill="#FF6B6B"/><circle cx="18" cy="8" r="1.6" fill="#FFFFFF"/></svg></div>
+        </div>
+      </div>
+    </div></div>
+<script>
+  document.getElementById('light').addEventListener('change', e =>
+    document.body.classList.toggle('light', e.target.checked));
+</script>

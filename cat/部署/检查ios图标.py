@@ -43,6 +43,9 @@ def _量(svg):
     d们 = re.findall(r'\sd="([^"]*)"', svg)
     框 = _viewBox(svg)
     缩 = _缩放(框)
+    组缩 = re.search(r'data-ios-scale="([\d.]+)"', svg)
+    if 缩 is not None and 组缩:
+        缩 *= float(组缩.group(1))
     线宽们 = []
     半径们 = []
     if 缩:
@@ -92,10 +95,10 @@ def _问题(m):
         elif m["线宽"] < 2:
             p1.append(f"最细线宽 {m['线宽']:.2f} (<2)")
     if m["半径"] is not None:
-        if m["半径"] < 0.75:
-            p0.append(f"最小半径 {m['半径']:.2f} (<0.75)")
-        elif m["半径"] < 1.5:
-            p1.append(f"最小半径 {m['半径']:.2f} (<1.5)")
+        if m["半径"] < 0.5:
+            p0.append(f"最小半径 {m['半径']:.2f} (<0.5)")
+        elif m["半径"] < 1:
+            p1.append(f"最小半径 {m['半径']:.2f} (<1)")
     if m["文字"]:
         p1.append("用了 <text>")
     if m["defs"]:

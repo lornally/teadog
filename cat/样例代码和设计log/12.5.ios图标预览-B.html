@@ -1,0 +1,676 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>iOS 图标预览 · 批次 B：彩色线图标加粗</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#000; color:#ddd; font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; padding:22px; }
+  h1 { font-size:18px; margin:0 0 4px; color:#fff; }
+  .sub { color:#9a9a9a; font-size:12px; margin-bottom:14px; line-height:1.6; }
+  .bar { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; color:#9a9a9a; font-size:12px; }
+  .grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; }
+  .card { background:#111; border-radius:12px; padding:10px; }
+  .title { font-weight:600; color:#fff; margin-bottom:6px; }
+  .pair { display:flex; gap:8px; }
+  .side { flex:1; min-width:0; text-align:center; }
+  .label { font-size:10px; color:#777; margin-bottom:2px; }
+  .new .label { color:#8fd6b0; }
+  .big { display:flex; align-items:center; justify-content:center; height:72px; }
+  .big svg { width:60px; height:60px; }
+  .small { margin-top:5px; height:22px; }
+  .small svg { width:20px; height:20px; }
+  .tag { font-size:10px; color:#8f8f8f; margin-top:4px; line-height:1.3; }
+  .new .tag { color:#8fd6b0; }
+  label { cursor:pointer; user-select:none; }
+  body.light { background:#fff; color:#222; }
+  body.light .card { background:#f4f4f5; }
+  body.light .title { color:#111; }
+  body.light .tag { color:#777; }
+  body.light .label { color:#777; }
+  body.light .new .label { color:#18794e; }
+  body.light .new .tag { color:#18794e; }
+  body.light h1 { color:#111; }
+  body.light .sub, body.light .bar { color:#666; }
+</style>
+<div class="bar">
+  <div>上排 60px · 下排 20px（约 11pt @2x）</div>
+  <label><input type="checkbox" id="light"> 白底</label>
+</div>
+<h1>iOS 图标预览 · 批次 B：彩色线图标加粗</h1>
+<div class="sub">
+  旧图取改前快照，新图取当前 ios.yaml。黑底是 iPhone 实际背景。<br>
+  改后指标：24×24 viewBox、≤6 图元、≤24 条 path 命令、线宽/细节 ≥2。
+</div>
+<div class="grid">
+    <div class="card">
+      <div class="title">垃圾桶</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="垃圾桶">
+  <path d="M27 35Q64 26 101 35L89 107q-1 9-10 9H49q-9 0-10-9z" fill="none" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>1 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="垃圾桶">
+  <path d="M27 35Q64 26 101 35L89 107q-1 9-10 9H49q-9 0-10-9z" fill="none" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="垃圾桶">
+  <path d="M27 35Q64 26 101 35L89 107q-1 9-10 9H49q-9 0-10-9z" fill="none" stroke="#94A3B8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>1 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="垃圾桶">
+  <path d="M27 35Q64 26 101 35L89 107q-1 9-10 9H49q-9 0-10-9z" fill="none" stroke="#94A3B8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">需求</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 8 108 112" width="108" height="112" role="img" aria-label="需求">
+  <rect x="22" y="14" width="84" height="100" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="7"/>
+  <rect x="43" y="8" width="42" height="18" rx="7" fill="#38BDF8"/>
+  <path d="M42 48l8 8l16-18M42 76l8 8l16-18" fill="none" stroke="#22C55E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 51h18M73 79h18" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/>
+  <path d="M41 101h48" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">12 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 8 108 112" width="108" height="112" role="img" aria-label="需求">
+  <rect x="22" y="14" width="84" height="100" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="7"/>
+  <rect x="43" y="8" width="42" height="18" rx="7" fill="#38BDF8"/>
+  <path d="M42 48l8 8l16-18M42 76l8 8l16-18" fill="none" stroke="#22C55E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 51h18M73 79h18" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/>
+  <path d="M41 101h48" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 8 108 112" width="108" height="112" role="img" aria-label="需求">
+  <rect x="22" y="14" width="84" height="100" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="9"/>
+  <rect x="43" y="8" width="42" height="18" rx="7" fill="#38BDF8"/>
+  <path d="M42 48l8 8l16-18M42 76l8 8l16-18" fill="none" stroke="#22C55E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 51h18M73 79h18" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M41 101h48" stroke="#CBD5E1" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">12 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 8 108 112" width="108" height="112" role="img" aria-label="需求">
+  <rect x="22" y="14" width="84" height="100" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="9"/>
+  <rect x="43" y="8" width="42" height="18" rx="7" fill="#38BDF8"/>
+  <path d="M42 48l8 8l16-18M42 76l8 8l16-18" fill="none" stroke="#22C55E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 51h18M73 79h18" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M41 101h48" stroke="#CBD5E1" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">数据</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="数据">
+  <ellipse cx="64" cy="25" rx="44" ry="17" fill="#38BDF8"/>
+  <path d="M20 25v56c0 10 20 18 44 18s44-8 44-18V25" fill="#0EA5E9"/>
+  <path d="M20 52c0 10 20 18 44 18s44-8 44-18M20 79c0 10 20 18 44 18s44-8 44-18" fill="none" stroke="#E0F2FE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 107h52" stroke="#0369A1" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">13 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="数据">
+  <ellipse cx="64" cy="25" rx="44" ry="17" fill="#38BDF8"/>
+  <path d="M20 25v56c0 10 20 18 44 18s44-8 44-18V25" fill="#0EA5E9"/>
+  <path d="M20 52c0 10 20 18 44 18s44-8 44-18M20 79c0 10 20 18 44 18s44-8 44-18" fill="none" stroke="#E0F2FE" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 107h52" stroke="#0369A1" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="数据">
+  <ellipse cx="64" cy="25" rx="44" ry="17" fill="#38BDF8"/>
+  <path d="M20 25v56c0 10 20 18 44 18s44-8 44-18V25" fill="#0EA5E9"/>
+  <path d="M20 52c0 10 20 18 44 18s44-8 44-18M20 79c0 10 20 18 44 18s44-8 44-18" fill="none" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M38 107h52" stroke="#0369A1" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">13 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="数据">
+  <ellipse cx="64" cy="25" rx="44" ry="17" fill="#38BDF8"/>
+  <path d="M20 25v56c0 10 20 18 44 18s44-8 44-18V25" fill="#0EA5E9"/>
+  <path d="M20 52c0 10 20 18 44 18s44-8 44-18M20 79c0 10 20 18 44 18s44-8 44-18" fill="none" stroke="#E0F2FE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M38 107h52" stroke="#0369A1" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">时序</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="116" height="116" role="img" aria-label="时序">
+  <circle cx="64" cy="64" r="54" fill="#8B5CF6"/>
+  <circle cx="64" cy="64" r="38" fill="#EEF2FF"/>
+  <path d="M64 38v29l22 13" fill="none" stroke="#4F46E5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 25l13 13M103 25L90 38" stroke="#C4B5FD" stroke-width="8" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="116" height="116" role="img" aria-label="时序">
+  <circle cx="64" cy="64" r="54" fill="#8B5CF6"/>
+  <circle cx="64" cy="64" r="38" fill="#EEF2FF"/>
+  <path d="M64 38v29l22 13" fill="none" stroke="#4F46E5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 25l13 13M103 25L90 38" stroke="#C4B5FD" stroke-width="8" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="116" height="116" role="img" aria-label="时序">
+  <circle cx="64" cy="64" r="54" fill="#8B5CF6"/>
+  <circle cx="64" cy="64" r="38" fill="#EEF2FF"/>
+  <path d="M64 38v29l22 13" fill="none" stroke="#4F46E5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 25l13 13M103 25L90 38" stroke="#C4B5FD" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="116" height="116" role="img" aria-label="时序">
+  <circle cx="64" cy="64" r="54" fill="#8B5CF6"/>
+  <circle cx="64" cy="64" r="38" fill="#EEF2FF"/>
+  <path d="M64 38v29l22 13" fill="none" stroke="#4F46E5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 25l13 13M103 25L90 38" stroke="#C4B5FD" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">布尔值</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="布尔值">
+  <rect x="13" y="27" width="102" height="74" rx="37" fill="#CBD5E1"/>
+  <rect x="13" y="27" width="52" height="74" rx="26" fill="#22C55E"/>
+  <rect x="63" y="27" width="52" height="74" rx="26" fill="#EF4444"/>
+  <path d="M31 63l10 11l18-25" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 51l18 26M99 51L81 77" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="布尔值">
+  <rect x="13" y="27" width="102" height="74" rx="37" fill="#CBD5E1"/>
+  <rect x="13" y="27" width="52" height="74" rx="26" fill="#22C55E"/>
+  <rect x="63" y="27" width="52" height="74" rx="26" fill="#EF4444"/>
+  <path d="M31 63l10 11l18-25" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 51l18 26M99 51L81 77" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="布尔值">
+  <rect x="13" y="27" width="102" height="74" rx="37" fill="#CBD5E1"/>
+  <rect x="13" y="27" width="52" height="74" rx="26" fill="#22C55E"/>
+  <rect x="63" y="27" width="52" height="74" rx="26" fill="#EF4444"/>
+  <path d="M31 63l10 11l18-25" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 51l18 26M99 51L81 77" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">7 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="布尔值">
+  <rect x="13" y="27" width="102" height="74" rx="37" fill="#CBD5E1"/>
+  <rect x="13" y="27" width="52" height="74" rx="26" fill="#22C55E"/>
+  <rect x="63" y="27" width="52" height="74" rx="26" fill="#EF4444"/>
+  <path d="M31 63l10 11l18-25" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 51l18 26M99 51L81 77" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">逻辑运算</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="逻辑运算">
+  <circle cx="29" cy="35" r="14" fill="#38BDF8"/>
+  <circle cx="29" cy="93" r="14" fill="#38BDF8"/>
+  <path d="M48 22h15c24 0 43 19 43 42s-19 42-43 42H48c11-25 11-59 0-84Z" fill="#A78BFA" stroke="#6D28D9" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M43 35h23M43 93h23M101 64h16" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="104" cy="64" r="11" fill="#F97316"/>
+</svg></div>
+          <div class="tag">13 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="逻辑运算">
+  <circle cx="29" cy="35" r="14" fill="#38BDF8"/>
+  <circle cx="29" cy="93" r="14" fill="#38BDF8"/>
+  <path d="M48 22h15c24 0 43 19 43 42s-19 42-43 42H48c11-25 11-59 0-84Z" fill="#A78BFA" stroke="#6D28D9" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M43 35h23M43 93h23M101 64h16" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="104" cy="64" r="11" fill="#F97316"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="逻辑运算">
+  <circle cx="29" cy="35" r="14" fill="#38BDF8"/>
+  <circle cx="29" cy="93" r="14" fill="#38BDF8"/>
+  <path d="M48 22h15c24 0 43 19 43 42s-19 42-43 42H48c11-25 11-59 0-84Z" fill="#A78BFA" stroke="#6D28D9" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M43 35h23M43 93h23M101 64h16" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="104" cy="64" r="11" fill="#F97316"/>
+</svg></div>
+          <div class="tag">13 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="逻辑运算">
+  <circle cx="29" cy="35" r="14" fill="#38BDF8"/>
+  <circle cx="29" cy="93" r="14" fill="#38BDF8"/>
+  <path d="M48 22h15c24 0 43 19 43 42s-19 42-43 42H48c11-25 11-59 0-84Z" fill="#A78BFA" stroke="#6D28D9" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M43 35h23M43 93h23M101 64h16" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="104" cy="64" r="11" fill="#F97316"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">判断条件</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="判断条件">
+  <path d="M64 10l48 48l-48 48l-48-48z" fill="#FDE68A" stroke="#F59E0B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M49 55h30M64 40v30" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 106v10M29 91l-13 13M99 91l13 13" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="116" r="6" fill="#2563EB"/>
+  <circle cx="16" cy="104" r="6" fill="#2563EB"/>
+  <circle cx="112" cy="104" r="6" fill="#2563EB"/>
+</svg></div>
+          <div class="tag">15 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="判断条件">
+  <path d="M64 10l48 48l-48 48l-48-48z" fill="#FDE68A" stroke="#F59E0B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M49 55h30M64 40v30" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 106v10M29 91l-13 13M99 91l13 13" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="116" r="6" fill="#2563EB"/>
+  <circle cx="16" cy="104" r="6" fill="#2563EB"/>
+  <circle cx="112" cy="104" r="6" fill="#2563EB"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="判断条件">
+  <path d="M64 10l48 48l-48 48l-48-48z" fill="#FDE68A" stroke="#F59E0B" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M49 55h30M64 40v30" stroke="#92400E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 106v10M29 91l-13 13M99 91l13 13" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="64" cy="116" r="6" fill="#2563EB"/>
+  <circle cx="16" cy="104" r="6" fill="#2563EB"/>
+  <circle cx="112" cy="104" r="6" fill="#2563EB"/>
+</svg></div>
+          <div class="tag">15 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 112 116" width="112" height="116" role="img" aria-label="判断条件">
+  <path d="M64 10l48 48l-48 48l-48-48z" fill="#FDE68A" stroke="#F59E0B" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M49 55h30M64 40v30" stroke="#92400E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 106v10M29 91l-13 13M99 91l13 13" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="64" cy="116" r="6" fill="#2563EB"/>
+  <circle cx="16" cy="104" r="6" fill="#2563EB"/>
+  <circle cx="112" cy="104" r="6" fill="#2563EB"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">操作</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 8 114 112" width="114" height="112" role="img" aria-label="操作">
+  <circle cx="64" cy="33" r="22" fill="#FBCFE8"/>
+  <path d="M24 113c4-30 20-48 40-48s36 18 40 48z" fill="#EC4899"/>
+  <path d="M35 86h58" stroke="#F9A8D4" stroke-width="9" stroke-linecap="round"/>
+  <path d="M90 29h26M103 16v26" stroke="#38BDF8" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">10 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 8 114 112" width="114" height="112" role="img" aria-label="操作">
+  <circle cx="64" cy="33" r="22" fill="#FBCFE8"/>
+  <path d="M24 113c4-30 20-48 40-48s36 18 40 48z" fill="#EC4899"/>
+  <path d="M35 86h58" stroke="#F9A8D4" stroke-width="9" stroke-linecap="round"/>
+  <path d="M90 29h26M103 16v26" stroke="#38BDF8" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 8 114 112" width="114" height="112" role="img" aria-label="操作">
+  <circle cx="64" cy="33" r="22" fill="#FBCFE8"/>
+  <path d="M24 113c4-30 20-48 40-48s36 18 40 48z" fill="#EC4899"/>
+  <path d="M35 86h58" stroke="#F9A8D4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M90 29h26M103 16v26" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">10 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="7 8 114 112" width="114" height="112" role="img" aria-label="操作">
+  <circle cx="64" cy="33" r="22" fill="#FBCFE8"/>
+  <path d="M24 113c4-30 20-48 40-48s36 18 40 48z" fill="#EC4899"/>
+  <path d="M35 86h58" stroke="#F9A8D4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M90 29h26M103 16v26" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">脉络</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脉络">
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="#86EFAC"/>
+  <path d="M24 98C45 77 65 55 101 24" fill="none" stroke="#166534" stroke-width="10" stroke-linecap="round"/>
+  <path d="M47 75c-3-16-1-29 7-43M60 62c13 0 25 3 37 10M37 88c-1-11 2-22 8-32M74 48c8-1 17 1 26 5" fill="none" stroke="#22C55E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="none" stroke="#15803D" stroke-width="6" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">20 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脉络">
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="#86EFAC"/>
+  <path d="M24 98C45 77 65 55 101 24" fill="none" stroke="#166534" stroke-width="10" stroke-linecap="round"/>
+  <path d="M47 75c-3-16-1-29 7-43M60 62c13 0 25 3 37 10M37 88c-1-11 2-22 8-32M74 48c8-1 17 1 26 5" fill="none" stroke="#22C55E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="none" stroke="#15803D" stroke-width="6" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脉络">
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="#86EFAC"/>
+  <path d="M24 98C45 77 65 55 101 24" fill="none" stroke="#166534" stroke-width="10" stroke-linecap="round"/>
+  <path d="M47 75c-3-16-1-29 7-43M60 62c13 0 25 3 37 10M37 88c-1-11 2-22 8-32M74 48c8-1 17 1 26 5" fill="none" stroke="#22C55E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="none" stroke="#15803D" stroke-width="10" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">20 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="脉络">
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="#86EFAC"/>
+  <path d="M24 98C45 77 65 55 101 24" fill="none" stroke="#166534" stroke-width="10" stroke-linecap="round"/>
+  <path d="M47 75c-3-16-1-29 7-43M60 62c13 0 25 3 37 10M37 88c-1-11 2-22 8-32M74 48c8-1 17 1 26 5" fill="none" stroke="#22C55E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M18 70C35 22 82 7 110 20c1 34-20 79-70 88C26 98 19 86 18 70Z" fill="none" stroke="#15803D" stroke-width="10" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">架构</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="架构">
+  <rect x="44" y="10" width="40" height="28" rx="7" fill="#60A5FA"/>
+  <rect x="12" y="76" width="34" height="34" rx="7" fill="#22C55E"/>
+  <rect x="47" y="76" width="34" height="34" rx="7" fill="#F97316"/>
+  <rect x="82" y="76" width="34" height="34" rx="7" fill="#A78BFA"/>
+  <path d="M64 38v20M29 76V58h70v18M64 58v18" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 24h18M23 93h12M58 93h12M93 93h12" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">16 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="架构">
+  <rect x="44" y="10" width="40" height="28" rx="7" fill="#60A5FA"/>
+  <rect x="12" y="76" width="34" height="34" rx="7" fill="#22C55E"/>
+  <rect x="47" y="76" width="34" height="34" rx="7" fill="#F97316"/>
+  <rect x="82" y="76" width="34" height="34" rx="7" fill="#A78BFA"/>
+  <path d="M64 38v20M29 76V58h70v18M64 58v18" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 24h18M23 93h12M58 93h12M93 93h12" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="架构">
+  <rect x="44" y="10" width="40" height="28" rx="7" fill="#60A5FA"/>
+  <rect x="12" y="76" width="34" height="34" rx="7" fill="#22C55E"/>
+  <rect x="47" y="76" width="34" height="34" rx="7" fill="#F97316"/>
+  <rect x="82" y="76" width="34" height="34" rx="7" fill="#A78BFA"/>
+  <path d="M64 38v20M29 76V58h70v18M64 58v18" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 24h18M23 93h12M58 93h12M93 93h12" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">16 命令<br>6 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="架构">
+  <rect x="44" y="10" width="40" height="28" rx="7" fill="#60A5FA"/>
+  <rect x="12" y="76" width="34" height="34" rx="7" fill="#22C55E"/>
+  <rect x="47" y="76" width="34" height="34" rx="7" fill="#F97316"/>
+  <rect x="82" y="76" width="34" height="34" rx="7" fill="#A78BFA"/>
+  <path d="M64 38v20M29 76V58h70v18M64 58v18" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 24h18M23 93h12M58 93h12M93 93h12" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">分析</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="分析">
+  <rect x="16" y="14" width="72" height="86" rx="10" fill="#DBEAFE" stroke="#60A5FA" stroke-width="7"/>
+  <path d="M32 78V58M51 78V43M70 78V65" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M30 84h46" stroke="#93C5FD" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="78" cy="78" r="21" fill="#FFFFFF" fill-opacity=".82" stroke="#F97316" stroke-width="8"/>
+  <path d="M94 94l18 18" stroke="#EA580C" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">10 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="分析">
+  <rect x="16" y="14" width="72" height="86" rx="10" fill="#DBEAFE" stroke="#60A5FA" stroke-width="7"/>
+  <path d="M32 78V58M51 78V43M70 78V65" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M30 84h46" stroke="#93C5FD" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="78" cy="78" r="21" fill="#FFFFFF" fill-opacity=".82" stroke="#F97316" stroke-width="8"/>
+  <path d="M94 94l18 18" stroke="#EA580C" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="分析">
+  <rect x="16" y="14" width="72" height="86" rx="10" fill="#DBEAFE" stroke="#60A5FA" stroke-width="10"/>
+  <path d="M32 78V58M51 78V43M70 78V65" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M30 84h46" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="78" cy="78" r="21" fill="#FFFFFF" fill-opacity=".82" stroke="#F97316" stroke-width="10"/>
+  <path d="M94 94l18 18" stroke="#EA580C" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">10 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="分析">
+  <rect x="16" y="14" width="72" height="86" rx="10" fill="#DBEAFE" stroke="#60A5FA" stroke-width="10"/>
+  <path d="M32 78V58M51 78V43M70 78V65" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M30 84h46" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="78" cy="78" r="21" fill="#FFFFFF" fill-opacity=".82" stroke="#F97316" stroke-width="10"/>
+  <path d="M94 94l18 18" stroke="#EA580C" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">深度</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="深度">
+  <path d="M64 12l47 27l-47 27l-47-27z" fill="#93C5FD"/>
+  <path d="M17 39v30l47 27l47-27V39L64 66z" fill="#2563EB"/>
+  <path d="M17 69l47 27l47-27M64 66v30" fill="none" stroke="#DBEAFE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 99h56" stroke="#1E40AF" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">19 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="深度">
+  <path d="M64 12l47 27l-47 27l-47-27z" fill="#93C5FD"/>
+  <path d="M17 39v30l47 27l47-27V39L64 66z" fill="#2563EB"/>
+  <path d="M17 69l47 27l47-27M64 66v30" fill="none" stroke="#DBEAFE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 99h56" stroke="#1E40AF" stroke-width="9" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="深度">
+  <path d="M64 12l47 27l-47 27l-47-27z" fill="#93C5FD"/>
+  <path d="M17 39v30l47 27l47-27V39L64 66z" fill="#2563EB"/>
+  <path d="M17 69l47 27l47-27M64 66v30" fill="none" stroke="#DBEAFE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 99h56" stroke="#1E40AF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">19 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112" role="img" aria-label="深度">
+  <path d="M64 12l47 27l-47 27l-47-27z" fill="#93C5FD"/>
+  <path d="M17 39v30l47 27l47-27V39L64 66z" fill="#2563EB"/>
+  <path d="M17 69l47 27l47-27M64 66v30" fill="none" stroke="#DBEAFE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 99h56" stroke="#1E40AF" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">部署</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="部署">
+  <path d="M64 95V20" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 44l24-24l24 24" fill="none" stroke="#F97316" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 85c0 20 16 28 44 28s44-8 44-28" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="16" r="8" fill="#EF4444"/>
+</svg></div>
+          <div class="tag">8 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="部署">
+  <path d="M64 95V20" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 44l24-24l24 24" fill="none" stroke="#F97316" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 85c0 20 16 28 44 28s44-8 44-28" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="16" r="8" fill="#EF4444"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="部署">
+  <path d="M64 95V20" stroke="#F97316" stroke-width="11" stroke-linecap="round"/>
+  <path d="M40 44l24-24l24 24" fill="none" stroke="#F97316" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 85c0 20 16 28 44 28s44-8 44-28" fill="none" stroke="#38BDF8" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="64" cy="16" r="8" fill="#EF4444"/>
+</svg></div>
+          <div class="tag">8 命令<br>4 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="部署">
+  <path d="M64 95V20" stroke="#F97316" stroke-width="11" stroke-linecap="round"/>
+  <path d="M40 44l24-24l24 24" fill="none" stroke="#F97316" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 85c0 20 16 28 44 28s44-8 44-28" fill="none" stroke="#38BDF8" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="64" cy="16" r="8" fill="#EF4444"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">接口</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="接口">
+  <rect x="14" y="36" width="40" height="56" rx="8" fill="#38BDF8"/>
+  <rect x="74" y="36" width="40" height="56" rx="8" fill="#A78BFA"/>
+  <path d="M54 52h20M54 64h20M54 76h20" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="34" cy="64" r="8" fill="#FFFFFF"/>
+  <circle cx="94" cy="64" r="8" fill="#FFFFFF"/>
+</svg></div>
+          <div class="tag">6 命令<br>5 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="接口">
+  <rect x="14" y="36" width="40" height="56" rx="8" fill="#38BDF8"/>
+  <rect x="74" y="36" width="40" height="56" rx="8" fill="#A78BFA"/>
+  <path d="M54 52h20M54 64h20M54 76h20" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="34" cy="64" r="8" fill="#FFFFFF"/>
+  <circle cx="94" cy="64" r="8" fill="#FFFFFF"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="接口"><rect x="2" y="7" width="6" height="10" rx="2" fill="#38BDF8"/><rect x="16" y="7" width="6" height="10" rx="2" fill="#A78BFA"/><path d="M8 9.5h8M8 14.5h8" stroke="#EDEDF0" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+          <div class="tag">4 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="接口"><rect x="2" y="7" width="6" height="10" rx="2" fill="#38BDF8"/><rect x="16" y="7" width="6" height="10" rx="2" fill="#A78BFA"/><path d="M8 9.5h8M8 14.5h8" stroke="#EDEDF0" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">配置</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="配置">
+  <circle cx="64" cy="64" r="24" fill="#94A3B8"/>
+  <circle cx="64" cy="64" r="12" fill="#F8FAFC"/>
+  <path d="M64 10v16M64 102v16M10 64h16M102 64h16M26 26l11 11M91 91l11 11M26 102l11-11M91 37l11-11" stroke="#64748B" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">16 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="配置">
+  <circle cx="64" cy="64" r="24" fill="#94A3B8"/>
+  <circle cx="64" cy="64" r="12" fill="#F8FAFC"/>
+  <path d="M64 10v16M64 102v16M10 64h16M102 64h16M26 26l11 11M91 91l11 11M26 102l11-11M91 37l11-11" stroke="#64748B" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="配置">
+  <circle cx="64" cy="64" r="24" fill="#94A3B8"/>
+  <circle cx="64" cy="64" r="12" fill="#F8FAFC"/>
+  <path d="M64 10v16M64 102v16M10 64h16M102 64h16M26 26l11 11M91 91l11 11M26 102l11-11M91 37l11-11" stroke="#64748B" stroke-width="11" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">16 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="配置">
+  <circle cx="64" cy="64" r="24" fill="#94A3B8"/>
+  <circle cx="64" cy="64" r="12" fill="#F8FAFC"/>
+  <path d="M64 10v16M64 102v16M10 64h16M102 64h16M26 26l11 11M91 91l11 11M26 102l11-11M91 37l11-11" stroke="#64748B" stroke-width="11" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">安全</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="安全">
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="#22C55E"/>
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="none" stroke="#166534" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M48 64l10 12l22-24" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">17 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="安全">
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="#22C55E"/>
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="none" stroke="#166534" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M48 64l10 12l22-24" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="安全">
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="#22C55E"/>
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="none" stroke="#166534" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M48 64l10 12l22-24" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+          <div class="tag">17 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="安全">
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="#22C55E"/>
+  <path d="M64 10L20 34v30c0 30 18 48 44 54c26-6 44-24 44-54V34z" fill="none" stroke="#166534" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M48 64l10 12l22-24" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title">文本</div>
+      <div class="pair">
+        <div class="side">
+          <div class="label">改前</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 4 100 120" width="100" height="120" role="img" aria-label="文本">
+  <path d="M18 8h58l34 34v78H18z" fill="#DBEAFE" fill-opacity=".66" stroke="#60A5FA" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M76 8v36h34" fill="#93C5FD" fill-opacity=".9" stroke="#60A5FA" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M35 63h58M35 83h58M35 103h40" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">15 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 4 100 120" width="100" height="120" role="img" aria-label="文本">
+  <path d="M18 8h58l34 34v78H18z" fill="#DBEAFE" fill-opacity=".66" stroke="#60A5FA" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M76 8v36h34" fill="#93C5FD" fill-opacity=".9" stroke="#60A5FA" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M35 63h58M35 83h58M35 103h40" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+        <div class="side new">
+          <div class="label">改后</div>
+          <div class="big"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 4 100 120" width="100" height="120" role="img" aria-label="文本">
+  <path d="M18 8h58l34 34v78H18z" fill="#DBEAFE" fill-opacity=".66" stroke="#60A5FA" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M76 8v36h34" fill="#93C5FD" fill-opacity=".9" stroke="#60A5FA" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M35 63h58M35 83h58M35 103h40" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+          <div class="tag">15 命令<br>3 图元</div>
+          <div class="small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 4 100 120" width="100" height="120" role="img" aria-label="文本">
+  <path d="M18 8h58l34 34v78H18z" fill="#DBEAFE" fill-opacity=".66" stroke="#60A5FA" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M76 8v36h34" fill="#93C5FD" fill-opacity=".9" stroke="#60A5FA" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M35 63h58M35 83h58M35 103h40" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+</svg></div>
+        </div>
+      </div>
+    </div></div>
+<script>
+  document.getElementById('light').addEventListener('change', e =>
+    document.body.classList.toggle('light', e.target.checked));
+</script>

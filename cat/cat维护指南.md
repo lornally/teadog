@@ -119,16 +119,16 @@ python3 cat/部署/检查ios图标.py
 - Python
   - 包配置 `python/pyproject.toml`，模块 `python/cat/`
   - 手写 `__init__.py`，生成 `_data.py`
-  - 公开名：`关键词`、`图标`
+  - 公开名：`关键词`、`图标`、`图标关键字`、`待办关键字`
 - Swift
   - 包描述 `Package.swift` 在**仓库根**，target 指 `cat/swift/Sources/Cat`
   - 手写 `Cat.swift`，生成 `Data.swift`（macos/ios 两套图标，iOS 编译时自动选 ios）
   - 生成 `Resources/Assets.xcassets`（ios.yaml 导出的 asset catalog）
-  - 公开名：`keywords`、`icons`、`icon(for:)`、`CatAssets.bundle`
+  - 公开名：`keywords`、`icons`、`icon(for:)`、`CatAssets.bundle`、`iconKeywords`、`todoKeywords`
 - Ruby
   - 包描述 `ruby/cat.gemspec`
   - 手写 `ruby/lib/cat.rb`，生成 `ruby/lib/cat/data.rb`
-  - 公开名：`Cat::KEYWORDS`、`Cat::ICONS`、`Cat.svg`
+  - 公开名：`Cat::KEYWORDS`、`Cat::ICONS`、`Cat.svg`、`Cat::ICON_KEYWORDS`、`Cat::TODO_KEYWORDS`
 
 ### 3.2 开发新的语言包（以 ruby 为样例）
 
@@ -163,7 +163,11 @@ python3 cat/部署/build.py   # 在仓库根执行
 - `swift/Sources/Cat/Data.swift` —— Swift 数据（macos + ios）
 - `swift/Sources/Cat/Resources/Assets.xcassets` —— iOS 图标资源（每个图标一个 imageset）
 - `ruby/lib/cat/data.rb` —— Ruby 数据
+- `cat/词表/dogkey.yaml` —— 图标关键字列表；= key.yaml 去掉 `X框` 和框词干 X
+- `cat/词表/todokey.yaml` —— 待办词干 → 状态
 - `图标清单.md` —— 完整图标/关键词对照表
+
+状态名：未办框→待办，进行框→持续，暂缓框→暂缓，已办框→完成，待定框→待办；列表=无框。
 
 校验（任一失败直接报错）：
 
@@ -171,6 +175,8 @@ python3 cat/部署/build.py   # 在仓库根执行
 - 值不是字符串（数字/布尔要加引号）
 - 主题 yaml 缺 `key.yaml` 里的图标
 - 主题 yaml 有多余图标（没被任何关键词引用）
+- 每个 `X框` 的值是规范框之一，且 X 在 key.yaml 有普通图标
+- dogkey 不含 `X框` 或框词干
 - SVG 里指定了字体（`font-family` / `font-face` / `font:`）
 
 生成物必须提交：pip / SPM / Bundler 直接消费仓库，不会替我们跑 build。不要手改生成物。
@@ -212,8 +218,8 @@ gem "cat", git: "ssh://git@github.com/lornally/teadog.git", tag: "1.0.2", glob: 
 
 ## 6. 不要做
 
-- 不要手改 `_data.py` / `Data.swift` / `data.rb` / `图标清单.md` / `Resources/Assets.xcassets`。
-- 不要改 Python 公开名 `关键词` / `图标`，不要改 Swift 的 `keywords` / `icons` / `icon(for:)`，不要改 Ruby 的 `Cat::KEYWORDS` / `Cat::ICONS` / `Cat.svg`；因为消费方已依赖。
+- 不要手改 `_data.py` / `Data.swift` / `data.rb` / `图标清单.md` / `Resources/Assets.xcassets` / `词表/` 下的 YAML。
+- 不要改 Python 公开名 `关键词` / `图标` / `图标关键字` / `待办关键字`，不要改 Swift 的 `keywords` / `icons` / `icon(for:)` / `iconKeywords` / `todoKeywords`，不要改 Ruby 的 `Cat::KEYWORDS` / `Cat::ICONS` / `Cat.svg` / `Cat::ICON_KEYWORDS` / `Cat::TODO_KEYWORDS`；因为消费方已依赖。
 - 不要在 SVG 里写字体指定（`font-family` / `font-face` / `font:`）；不能假定用户系统有该字体。
 - `key.yaml` 和主题 yaml 的增删改要公告。
 - 生成的 Python/Swift/Ruby 代码要提交，别人实际依赖的是这些生成代码。

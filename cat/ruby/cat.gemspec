@@ -1,6 +1,6 @@
 Gem::Specification.new do |spec|
   spec.name = "cat"
-  spec.version = "26.12.5.2"
+  spec.version = "26.12.9.3"
   spec.summary = "icon 关键词标准: key.yaml + macos.yaml 的 Ruby 数据包"
   spec.authors = ["lornally"]
   spec.homepage = "https://github.com/lornally/teadog"

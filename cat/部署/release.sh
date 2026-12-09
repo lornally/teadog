@@ -59,17 +59,25 @@ if ! git diff --cached --quiet; then
     exit 1
 fi
 
+# build.py 需要 pyyaml; 默认 python3 未必有 (Homebrew/framework 的都没装).
+py="$(command -v python3)"
+"$py" -c 'import yaml' 2>/dev/null || py=/Users/Shared/.pysidenv/bin/python3
+"$py" -c 'import yaml' 2>/dev/null || {
+    echo "缺少 pyyaml: 先 py312 激活环境, 或给 $py 装上 pyyaml" >&2
+    exit 1
+}
+
 echo "==> 版本 $ver, tag $tag"
 echo "==> 生成数据"
-python3 cat/部署/build.py
+"$py" cat/部署/build.py
 
 echo "==> 验证生成物"
 swift build
-PYTHONPATH=cat/python python3 -c 'import cat'
+PYTHONPATH=cat/python "$py" -c 'import cat'
 ruby -Icat/ruby/lib -e 'require "cat"'
 
 echo "==> 改版本号"
-python3 - "$ver" <<'PY'
+"$py" - "$ver" <<'PY'
 import re
 import sys
 from pathlib import Path

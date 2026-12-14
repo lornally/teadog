@@ -6,6 +6,11 @@ build-backend = "setuptools.build_meta"
 name = "cat"
 version = "26.12.14.5"
 description = "icon 关键词标准: key.yaml + macos.yaml 的 Python 数据包"
+license = { text = "MPL-2.0" }
+classifiers = [
+    "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+]
 
 [tool.setuptools]
 packages = ["cat"]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSES/Apache-2.0.txt"]

@@ -110,7 +110,18 @@ python3 cat/部署/检查ios图标.py
 
 检查记录见 [12.5.ios图标检查.md](样例代码和设计log/12.5.ios图标检查.md)。线间距脚本查不了，多图元/多子路径的图标要人工看。
 
-数字/字母徽标（123 个）是另一类，未按此规范检查；其中 109 个用 `<text>`，取决于 iOS 渲染器是否支持文字。
+数字/字母/评分徽标（132 个）是另一类，未按此规范检查；其中大部分用 `<text>`，取决于 iOS 渲染器是否支持文字。
+
+### 2.5 图标版权
+
+- 只收自绘、CC0/公有领域、或明确允许再分发和演绎的图标；来源不明的不要进仓库。
+- 禁止 CC 许可证元数据（`cc:license`）、Iconfont 标记（`p-id` / `t="..."`）、未登记的 `data-swindex`、外链图片。
+- IconPark（Apache-2.0）的 5 个图标（上升、分叉、ing、no83、no84）登记在 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)，并在 `检查图标版权.py` 的 `_允许IconPark` 中放行；新增/删除第三方图标要同步两处。
+- build 会自动跑检查，失败即停止。单独检查：
+
+```sh
+python3 cat/部署/检查图标版权.py
+```
 
 ## 3. 语言包维护
 
@@ -178,6 +189,7 @@ python3 cat/部署/build.py   # 在仓库根执行
 - 每个 `X框` 的值是规范框之一，且 X 在 key.yaml 有普通图标
 - dogkey 不含 `X框` 或框词干
 - SVG 里指定了字体（`font-family` / `font-face` / `font:`）
+- 图标版权检查：CC 许可证元数据、Iconfont 标记、未登记的 `data-swindex`、外链图片
 
 生成物必须提交：pip / SPM / Bundler 直接消费仓库，不会替我们跑 build。不要手改生成物。
 
@@ -221,6 +233,7 @@ gem "cat", git: "ssh://git@github.com/lornally/teadog.git", tag: "1.0.2", glob: 
 - 不要手改 `_data.py` / `Data.swift` / `data.rb` / `图标清单.md` / `Resources/Assets.xcassets` / `词表/` 下的 YAML。
 - 不要改 Python 公开名 `关键词` / `图标` / `图标关键字` / `待办关键字`，不要改 Swift 的 `keywords` / `icons` / `icon(for:)` / `iconKeywords` / `todoKeywords`，不要改 Ruby 的 `Cat::KEYWORDS` / `Cat::ICONS` / `Cat.svg` / `Cat::ICON_KEYWORDS` / `Cat::TODO_KEYWORDS`；因为消费方已依赖。
 - 不要在 SVG 里写字体指定（`font-family` / `font-face` / `font:`）；不能假定用户系统有该字体。
+- 不要把来源不明的第三方图标放进仓库；版权规则见 2.5。
 - `key.yaml` 和主题 yaml 的增删改要公告。
 - 生成的 Python/Swift/Ruby 代码要提交，别人实际依赖的是这些生成代码。
 - 中文名的目录/文件名不要被 Python/Swift/Ruby 包代码引用（它们不参与编译）。
@@ -229,3 +242,8 @@ gem "cat", git: "ssh://git@github.com/lornally/teadog.git", tag: "1.0.2", glob: 
 
 1. 改 YAML，见第 2 节。
 2. 发版（脚本会自动跑 build），见第 5 节。
+
+## 8. 许可证
+
+- 本仓库原创代码、关键词数据和图标采用 [MPL-2.0](../LICENSE)：直接使用可以闭源；修改 MPL 文件并分发时，修改部分要按 MPL 开源。
+- 第三方图标见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)；IconPark 图标为 Apache-2.0。

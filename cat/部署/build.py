@@ -10,6 +10,7 @@ import os
 import yaml
 
 from export_assets import 写资源
+from 检查图标版权 import 检查全部
 
 
 _根 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -177,6 +178,9 @@ def _写(相对路径, 内容):
 
 
 if __name__ == "__main__":
+    版权错误 = 检查全部()
+    if 版权错误:
+        raise SystemExit("图标版权检查失败:\n" + "\n".join(f"  - {项}" for 项 in 版权错误))
     关键词表, 主题表 = 读cat()
     基础图标表 = 主题表[_基础主题]
     写python(关键词表, 基础图标表)

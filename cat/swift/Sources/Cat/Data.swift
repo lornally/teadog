@@ -410,6 +410,7 @@ public let keywords: [String: String] = [
     "毛主席": "毛选",
     "伟人": "毛选",
     "圣人": "毛选",
+    "1.0": "1.0",
     "1.1": "1.1",
     "1.2": "1.2",
     "1.3": "1.3",
@@ -419,6 +420,7 @@ public let keywords: [String: String] = [
     "1.7": "1.7",
     "1.8": "1.8",
     "1.9": "1.9",
+    "2.0": "2.0",
     "2.1": "2.1",
     "2.2": "2.2",
     "2.3": "2.3",
@@ -428,6 +430,7 @@ public let keywords: [String: String] = [
     "2.7": "2.7",
     "2.8": "2.8",
     "2.9": "2.9",
+    "3.0": "3.0",
     "3.1": "3.1",
     "3.2": "3.2",
     "3.3": "3.3",
@@ -437,6 +440,7 @@ public let keywords: [String: String] = [
     "3.7": "3.7",
     "3.8": "3.8",
     "3.9": "3.9",
+    "4.0": "4.0",
     "4.1": "4.1",
     "4.2": "4.2",
     "4.3": "4.3",
@@ -446,6 +450,7 @@ public let keywords: [String: String] = [
     "4.7": "4.7",
     "4.8": "4.8",
     "4.9": "4.9",
+    "5.0": "5.0",
     "5.1": "5.1",
     "5.2": "5.2",
     "5.3": "5.3",
@@ -455,6 +460,7 @@ public let keywords: [String: String] = [
     "5.7": "5.7",
     "5.8": "5.8",
     "5.9": "5.9",
+    "6.0": "6.0",
     "6.1": "6.1",
     "6.2": "6.2",
     "6.3": "6.3",
@@ -464,6 +470,7 @@ public let keywords: [String: String] = [
     "6.7": "6.7",
     "6.8": "6.8",
     "6.9": "6.9",
+    "7.0": "7.0",
     "7.1": "7.1",
     "7.2": "7.2",
     "7.3": "7.3",
@@ -473,6 +480,7 @@ public let keywords: [String: String] = [
     "7.7": "7.7",
     "7.8": "7.8",
     "7.9": "7.9",
+    "8.0": "8.0",
     "8.1": "8.1",
     "8.2": "8.2",
     "8.3": "8.3",
@@ -482,6 +490,7 @@ public let keywords: [String: String] = [
     "8.7": "8.7",
     "8.8": "8.8",
     "8.9": "8.9",
+    "9.0": "9.0",
     "9.1": "9.1",
     "9.2": "9.2",
     "9.3": "9.3",
@@ -676,29 +685,29 @@ let _macosIcons: [String: String] = [
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48">
   <circle cx="24" cy="24" r="20" fill="#F472B6"/>
   <circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/>
-  <text x="24" y="36" text-anchor="middle" font-size="34" fill="#334155" font-weight="200">0</text>
+  <text x="24" y="36" text-anchor="middle" font-size="34" fill="#fff" font-weight="200">0</text>
 </svg>
 """#,
     "no1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#FFEAA7" d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2m.994 5.886c-.083-.777-1.008-1.16-1.617-.67l-.084.077l-2 2l-.083.094a1 1 0 0 0 0 1.226l.083.094l.094.083a1 1 0 0 0 1.226 0l.094-.083l.293-.293V16l.007.117a1 1 0 0 0 1.986 0L13 16V8z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#F44D43" d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2m.994 5.886c-.083-.777-1.008-1.16-1.617-.67l-.084.077l-2 2l-.083.094a1 1 0 0 0 0 1.226l.083.094l.094.083a1 1 0 0 0 1.226 0l.094-.083l.293-.293V16l.007.117a1 1 0 0 0 1.986 0L13 16V8z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.8571) translate(-8,-8)"><path fill="#45B7D1" d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1M6.9 6.052a.5.5 0 0 1-.8-.602a2.7 2.7 0 0 1 .504-.48c.313-.227.79-.47 1.396-.47a2 2 0 0 1 2 2c0 .548-.275 1.006-.59 1.373c-.308.36-.71.696-1.073.998l-.017.014c-.383.32-.723.605-.972.895q-.099.115-.168.22H9.5a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5c0-.548.275-1.005.59-1.371c.308-.36.709-.694 1.07-.996l.02-.016c.383-.32.723-.605.971-.895C8.9 6.932 9 6.702 9 6.5a1 1 0 0 0-1-1c-.331 0-.605.132-.807.28c-.1.072-.177.145-.228.198c-.038.04-.066.074-.066.074"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.8571) translate(-8,-8)"><path fill="#E96020" d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1M6.9 6.052a.5.5 0 0 1-.8-.602a2.7 2.7 0 0 1 .504-.48c.313-.227.79-.47 1.396-.47a2 2 0 0 1 2 2c0 .548-.275 1.006-.59 1.373c-.308.36-.71.696-1.073.998l-.017.014c-.383.32-.723.605-.972.895q-.099.115-.168.22H9.5a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5c0-.548.275-1.005.59-1.371c.308-.36.709-.694 1.07-.996l.02-.016c.383-.32.723-.605.971-.895C8.9 6.932 9 6.702 9 6.5a1 1 0 0 0-1-1c-.331 0-.605.132-.807.28c-.1.072-.177.145-.228.198c-.038.04-.066.074-.066.074"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(1.6667) translate(-14,-14)"><path fill="#FF6B6B" d="M2 14C2 7.373 7.373 2 14 2s12 5.373 12 12s-5.373 12-12 12S2 20.627 2 14m8.528-4.105a.75.75 0 0 0 1.052-.107l.005-.006l.03-.033a4.2 4.2 0 0 1 .701-.596a3.67 3.67 0 0 1 2.057-.653C15.88 8.5 17 9.617 17 10.875s-1.12 2.375-2.627 2.375H13.25a.75.75 0 0 0 0 1.5h1.123c1.507 0 2.627 1.117 2.627 2.375S15.88 19.5 14.373 19.5c-.862 0-1.561-.32-2.057-.653a4.2 4.2 0 0 1-.702-.596l-.03-.034l-.003-.003v-.001a.75.75 0 0 0-1.164.947h.001l.001.002l.002.003l.006.007l.018.02l.058.066q.073.082.207.213c.177.171.435.396.767.62c.665.447 1.652.909 2.896.909c2.224 0 4.127-1.681 4.127-3.875c0-1.305-.674-2.429-1.687-3.125c1.013-.696 1.687-1.82 1.687-3.125C18.5 8.681 16.597 7 14.373 7c-1.244 0-2.231.462-2.895.91a5.7 5.7 0 0 0-.975.832l-.058.065l-.018.021l-.006.007l-.002.003v.001l-.002.001a.75.75 0 0 0 .11 1.055"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(1.6667) translate(-14,-14)"><path fill="#C48021" d="M2 14C2 7.373 7.373 2 14 2s12 5.373 12 12s-5.373 12-12 12S2 20.627 2 14m8.528-4.105a.75.75 0 0 0 1.052-.107l.005-.006l.03-.033a4.2 4.2 0 0 1 .701-.596a3.67 3.67 0 0 1 2.057-.653C15.88 8.5 17 9.617 17 10.875s-1.12 2.375-2.627 2.375H13.25a.75.75 0 0 0 0 1.5h1.123c1.507 0 2.627 1.117 2.627 2.375S15.88 19.5 14.373 19.5c-.862 0-1.561-.32-2.057-.653a4.2 4.2 0 0 1-.702-.596l-.03-.034l-.003-.003v-.001a.75.75 0 0 0-1.164.947h.001l.001.002l.002.003l.006.007l.018.02l.058.066q.073.082.207.213c.177.171.435.396.767.62c.665.447 1.652.909 2.896.909c2.224 0 4.127-1.681 4.127-3.875c0-1.305-.674-2.429-1.687-3.125c1.013-.696 1.687-1.82 1.687-3.125C18.5 8.681 16.597 7 14.373 7c-1.244 0-2.231.462-2.895.91a5.7 5.7 0 0 0-.975.832l-.058.065l-.018.021l-.006.007l-.002.003v.001l-.002.001a.75.75 0 0 0 .11 1.055"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(1.0000) translate(-24,-24)"><path fill="#BB8FCE" d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20m3.5-29.42V27.5h2.25a1.25 1.25 0 1 1 0 2.5H27.5v2.75a1.25 1.25 0 1 1-2.5 0V30h-8.442c-1.235 0-1.974-1.375-1.293-2.405l9.209-13.925c.902-1.364 3.026-.726 3.026.91M25 17.406V27.5h-6.675z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(1.0000) translate(-24,-24)"><path fill="#7CA022" d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20m3.5-29.42V27.5h2.25a1.25 1.25 0 1 1 0 2.5H27.5v2.75a1.25 1.25 0 1 1-2.5 0V30h-8.442c-1.235 0-1.974-1.375-1.293-2.405l9.209-13.925c.902-1.364 3.026-.726 3.026.91M25 17.406V27.5h-6.675z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#FF9500" d="M2 10a8 8 0 1 1 16 0a8 8 0 0 1-16 0m6.8-4a.5.5 0 0 0-.497.446l-.3 2.75a.5.5 0 0 0 .51.554h.017l.047-.002a38 38 0 0 1 .733-.01c.444-.003.892.004 1.076.03a1.875 1.875 0 1 1-1.939 2.694a.5.5 0 1 0-.894.448a2.875 2.875 0 1 0 2.972-4.132c-.271-.038-.8-.043-1.22-.04q-.129 0-.246.002L9.249 7H12a.5.5 0 1 0 0-1z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#27AB5E" d="M2 10a8 8 0 1 1 16 0a8 8 0 0 1-16 0m6.8-4a.5.5 0 0 0-.497.446l-.3 2.75a.5.5 0 0 0 .51.554h.017l.047-.002a38 38 0 0 1 .733-.01c.444-.003.892.004 1.076.03a1.875 1.875 0 1 1-1.939 2.694a.5.5 0 1 0-.894.448a2.875 2.875 0 1 0 2.972-4.132c-.271-.038-.8-.043-1.22-.04q-.129 0-.246.002L9.249 7H12a.5.5 0 1 0 0-1z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#96CEB4" d="M10 2a8 8 0 1 0 0 16a8 8 0 0 0 0-16m0 7.5c1.208 0 2 .88 2 2s-.792 2-2 2a2 2 0 1 1 0-4m0 5c-.862 0-1.759-.29-2.434-1.04C6.895 12.714 6.5 11.579 6.5 10c0-1.171.264-2.28.839-3.113C7.927 6.035 8.827 5.5 10 5.5c1.623 0 2.417 1.091 2.682 1.563a.5.5 0 0 1-.871.49C11.621 7.218 11.094 6.5 10 6.5c-.827 0-1.427.36-1.839.955c-.402.584-.636 1.414-.66 2.383A3 3 0 0 1 10 8.5c1.792 0 3 1.36 3 3s-1.208 3-3 3"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#27A693" d="M10 2a8 8 0 1 0 0 16a8 8 0 0 0 0-16m0 7.5c1.208 0 2 .88 2 2s-.792 2-2 2a2 2 0 1 1 0-4m0 5c-.862 0-1.759-.29-2.434-1.04C6.895 12.714 6.5 11.579 6.5 10c0-1.171.264-2.28.839-3.113C7.927 6.035 8.827 5.5 10 5.5c1.623 0 2.417 1.091 2.682 1.563a.5.5 0 0 1-.871.49C11.621 7.218 11.094 6.5 10 6.5c-.827 0-1.427.36-1.839.955c-.402.584-.636 1.414-.66 2.383A3 3 0 0 1 10 8.5c1.792 0 3 1.36 3 3s-1.208 3-3 3"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#C7947A" d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10m-10.88 5.49c.05.01.13.01.13.01v.01c.36 0 .68-.25.74-.62c.86-5.12 3.8-8.61 3.83-8.64c.19-.22.23-.53.11-.8a.75.75 0 0 0-.68-.44h-6.5c-.41 0-.75.34-.75.75s.34.75.75.75h5.01c-1.03 1.53-2.63 4.41-3.26 8.12c-.06.4.21.79.62.86"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#269CD4" d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10m-10.88 5.49c.05.01.13.01.13.01v.01c.36 0 .68-.25.74-.62c.86-5.12 3.8-8.61 3.83-8.64c.19-.22.23-.53.11-.8a.75.75 0 0 0-.68-.44h-6.5c-.41 0-.75.34-.75.75s.34.75.75.75h5.01c-1.03 1.53-2.63 4.41-3.26 8.12c-.06.4.21.79.62.86"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no8": #"""
 <svg xmlns="http://www.w3.org/2000/svg"
@@ -713,7 +722,7 @@ let _macosIcons: [String: String] = [
 </svg>
 """#,
     "no9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-8,-8)"><path fill="#F7DC6F" d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-8.223 4.146c2.104 0 3.123-1.464 3.123-4.3c0-3.147-1.459-4.014-2.97-4.014c-1.63 0-2.871 1.02-2.871 2.73c0 1.706 1.171 2.667 2.566 2.667c1.06 0 1.7-.557 1.934-1.184h.076c.047 1.67-.475 3.023-1.834 3.023c-.71 0-1.149-.363-1.248-.72H5.258c.094.908.926 1.798 2.52 1.798Zm.118-3.972c.808 0 1.535-.528 1.535-1.594s-.668-1.676-1.56-1.676c-.838 0-1.517.616-1.517 1.659c0 1.072.708 1.61 1.54 1.61Z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-8,-8)"><path fill="#9377F7" d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-8.223 4.146c2.104 0 3.123-1.464 3.123-4.3c0-3.147-1.459-4.014-2.97-4.014c-1.63 0-2.871 1.02-2.871 2.73c0 1.706 1.171 2.667 2.566 2.667c1.06 0 1.7-.557 1.934-1.184h.076c.047 1.67-.475 3.023-1.834 3.023c-.71 0-1.149-.363-1.248-.72H5.258c.094.908.926 1.798 2.52 1.798Zm.118-3.972c.808 0 1.535-.528 1.535-1.594s-.668-1.676-1.56-1.676c-.838 0-1.517.616-1.517 1.659c0 1.072.708 1.61 1.54 1.61Z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no81": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#ffffff"></circle><circle cx="18" cy="18" r="9" fill="#000000"></circle><path fill="#ffffff" d="M13.703 20.203c0-1.406.773-2.443 1.881-3.041c-.826-.598-1.336-1.406-1.336-2.514c0-2.057 1.705-3.375 3.797-3.375c2.039 0 3.814 1.301 3.814 3.375c0 .984-.492 1.969-1.354 2.514c1.195.598 1.881 1.688 1.881 3.041c0 2.443-1.986 4.008-4.342 4.008c-2.425 0-4.341-1.652-4.341-4.008m2.742-.176c0 .896.527 1.758 1.6 1.758c1.002 0 1.6-.861 1.6-1.758c0-1.107-.633-1.758-1.6-1.758c-1.02.001-1.6.774-1.6 1.758m.334-5.097c0 .791.457 1.336 1.266 1.336c.809 0 1.283-.545 1.283-1.336c0-.756-.457-1.336-1.283-1.336c-.826 0-1.266.58-1.266 1.336"></path></svg>
@@ -1267,194 +1276,218 @@ let _macosIcons: [String: String] = [
   <circle cx="98" cy="24" r="5" fill="#E11D48"/>
 </svg>
 """#,
+    "1.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.0</text></svg>
+"""#,
     "1.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.1</text></svg>
 """#,
     "1.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.2</text></svg>
 """#,
     "1.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.3</text></svg>
 """#,
     "1.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.4</text></svg>
 """#,
     "1.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.5</text></svg>
 """#,
     "1.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.6</text></svg>
 """#,
     "1.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.7</text></svg>
 """#,
     "1.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.8</text></svg>
 """#,
     "1.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.9</text></svg>
+"""#,
+    "2.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.0</text></svg>
 """#,
     "2.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.1</text></svg>
 """#,
     "2.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.2</text></svg>
 """#,
     "2.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.3</text></svg>
 """#,
     "2.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.4</text></svg>
 """#,
     "2.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.5</text></svg>
 """#,
     "2.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.6</text></svg>
 """#,
     "2.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.7</text></svg>
 """#,
     "2.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.8</text></svg>
 """#,
     "2.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.9</text></svg>
+"""#,
+    "3.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.0</text></svg>
 """#,
     "3.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.1</text></svg>
 """#,
     "3.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.2</text></svg>
 """#,
     "3.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.3</text></svg>
 """#,
     "3.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.4</text></svg>
 """#,
     "3.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.5</text></svg>
 """#,
     "3.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.6</text></svg>
 """#,
     "3.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.7</text></svg>
 """#,
     "3.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.8</text></svg>
 """#,
     "3.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.9</text></svg>
+"""#,
+    "4.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.0</text></svg>
 """#,
     "4.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.1</text></svg>
 """#,
     "4.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.2</text></svg>
 """#,
     "4.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.3</text></svg>
 """#,
     "4.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.4</text></svg>
 """#,
     "4.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.5</text></svg>
 """#,
     "4.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.6</text></svg>
 """#,
     "4.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.7</text></svg>
 """#,
     "4.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.8</text></svg>
 """#,
     "4.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.9</text></svg>
+"""#,
+    "5.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.0</text></svg>
 """#,
     "5.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.1</text></svg>
 """#,
     "5.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.2</text></svg>
 """#,
     "5.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.3</text></svg>
 """#,
     "5.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.4</text></svg>
 """#,
     "5.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.5</text></svg>
 """#,
     "5.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.6</text></svg>
 """#,
     "5.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.7</text></svg>
 """#,
     "5.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.8</text></svg>
 """#,
     "5.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.9</text></svg>
+"""#,
+    "6.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.0</text></svg>
 """#,
     "6.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.1</text></svg>
 """#,
     "6.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.2</text></svg>
 """#,
     "6.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.3</text></svg>
 """#,
     "6.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.4</text></svg>
 """#,
     "6.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.5</text></svg>
 """#,
     "6.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.6</text></svg>
 """#,
     "6.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.7</text></svg>
 """#,
     "6.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.8</text></svg>
 """#,
     "6.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.9</text></svg>
+"""#,
+    "7.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.0</text></svg>
 """#,
     "7.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.1</text></svg>
 """#,
     "7.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.2</text></svg>
 """#,
     "7.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.3</text></svg>
 """#,
     "7.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.4</text></svg>
 """#,
     "7.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.5</text></svg>
 """#,
     "7.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.6</text></svg>
 """#,
     "7.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.7</text></svg>
 """#,
     "7.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.8</text></svg>
 """#,
     "7.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.9</text></svg>
+"""#,
+    "8.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.0</text></svg>
 """#,
     "8.1": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.1</text></svg>
@@ -1483,32 +1516,35 @@ let _macosIcons: [String: String] = [
     "8.9": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.9</text></svg>
 """#,
+    "9.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.0</text></svg>
+"""#,
     "9.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.1</text></svg>
 """#,
     "9.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.2</text></svg>
 """#,
     "9.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.3</text></svg>
 """#,
     "9.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.4</text></svg>
 """#,
     "9.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.5</text></svg>
 """#,
     "9.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.6</text></svg>
 """#,
     "9.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.7</text></svg>
 """#,
     "9.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.8</text></svg>
 """#,
     "9.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.9</text></svg>
 """#,
     "字母a": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#ED4A8C"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">a</text></svg>
@@ -1716,29 +1752,29 @@ let _iosIcons: [String: String] = [
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48">
   <circle cx="24" cy="24" r="20" fill="#F472B6"/>
   <circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/>
-  <text x="24" y="36" text-anchor="middle" font-size="34" fill="#334155" font-weight="200">0</text>
+  <text x="24" y="36" text-anchor="middle" font-size="34" fill="#fff" font-weight="200">0</text>
 </svg>
 """#,
     "no1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#FFEAA7" d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2m.994 5.886c-.083-.777-1.008-1.16-1.617-.67l-.084.077l-2 2l-.083.094a1 1 0 0 0 0 1.226l.083.094l.094.083a1 1 0 0 0 1.226 0l.094-.083l.293-.293V16l.007.117a1 1 0 0 0 1.986 0L13 16V8z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#F44D43" d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2m.994 5.886c-.083-.777-1.008-1.16-1.617-.67l-.084.077l-2 2l-.083.094a1 1 0 0 0 0 1.226l.083.094l.094.083a1 1 0 0 0 1.226 0l.094-.083l.293-.293V16l.007.117a1 1 0 0 0 1.986 0L13 16V8z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.8571) translate(-8,-8)"><path fill="#45B7D1" d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1M6.9 6.052a.5.5 0 0 1-.8-.602a2.7 2.7 0 0 1 .504-.48c.313-.227.79-.47 1.396-.47a2 2 0 0 1 2 2c0 .548-.275 1.006-.59 1.373c-.308.36-.71.696-1.073.998l-.017.014c-.383.32-.723.605-.972.895q-.099.115-.168.22H9.5a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5c0-.548.275-1.005.59-1.371c.308-.36.709-.694 1.07-.996l.02-.016c.383-.32.723-.605.971-.895C8.9 6.932 9 6.702 9 6.5a1 1 0 0 0-1-1c-.331 0-.605.132-.807.28c-.1.072-.177.145-.228.198c-.038.04-.066.074-.066.074"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.8571) translate(-8,-8)"><path fill="#E96020" d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1M6.9 6.052a.5.5 0 0 1-.8-.602a2.7 2.7 0 0 1 .504-.48c.313-.227.79-.47 1.396-.47a2 2 0 0 1 2 2c0 .548-.275 1.006-.59 1.373c-.308.36-.71.696-1.073.998l-.017.014c-.383.32-.723.605-.972.895q-.099.115-.168.22H9.5a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5c0-.548.275-1.005.59-1.371c.308-.36.709-.694 1.07-.996l.02-.016c.383-.32.723-.605.971-.895C8.9 6.932 9 6.702 9 6.5a1 1 0 0 0-1-1c-.331 0-.605.132-.807.28c-.1.072-.177.145-.228.198c-.038.04-.066.074-.066.074"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(1.6667) translate(-14,-14)"><path fill="#FF6B6B" d="M2 14C2 7.373 7.373 2 14 2s12 5.373 12 12s-5.373 12-12 12S2 20.627 2 14m8.528-4.105a.75.75 0 0 0 1.052-.107l.005-.006l.03-.033a4.2 4.2 0 0 1 .701-.596a3.67 3.67 0 0 1 2.057-.653C15.88 8.5 17 9.617 17 10.875s-1.12 2.375-2.627 2.375H13.25a.75.75 0 0 0 0 1.5h1.123c1.507 0 2.627 1.117 2.627 2.375S15.88 19.5 14.373 19.5c-.862 0-1.561-.32-2.057-.653a4.2 4.2 0 0 1-.702-.596l-.03-.034l-.003-.003v-.001a.75.75 0 0 0-1.164.947h.001l.001.002l.002.003l.006.007l.018.02l.058.066q.073.082.207.213c.177.171.435.396.767.62c.665.447 1.652.909 2.896.909c2.224 0 4.127-1.681 4.127-3.875c0-1.305-.674-2.429-1.687-3.125c1.013-.696 1.687-1.82 1.687-3.125C18.5 8.681 16.597 7 14.373 7c-1.244 0-2.231.462-2.895.91a5.7 5.7 0 0 0-.975.832l-.058.065l-.018.021l-.006.007l-.002.003v.001l-.002.001a.75.75 0 0 0 .11 1.055"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(1.6667) translate(-14,-14)"><path fill="#C48021" d="M2 14C2 7.373 7.373 2 14 2s12 5.373 12 12s-5.373 12-12 12S2 20.627 2 14m8.528-4.105a.75.75 0 0 0 1.052-.107l.005-.006l.03-.033a4.2 4.2 0 0 1 .701-.596a3.67 3.67 0 0 1 2.057-.653C15.88 8.5 17 9.617 17 10.875s-1.12 2.375-2.627 2.375H13.25a.75.75 0 0 0 0 1.5h1.123c1.507 0 2.627 1.117 2.627 2.375S15.88 19.5 14.373 19.5c-.862 0-1.561-.32-2.057-.653a4.2 4.2 0 0 1-.702-.596l-.03-.034l-.003-.003v-.001a.75.75 0 0 0-1.164.947h.001l.001.002l.002.003l.006.007l.018.02l.058.066q.073.082.207.213c.177.171.435.396.767.62c.665.447 1.652.909 2.896.909c2.224 0 4.127-1.681 4.127-3.875c0-1.305-.674-2.429-1.687-3.125c1.013-.696 1.687-1.82 1.687-3.125C18.5 8.681 16.597 7 14.373 7c-1.244 0-2.231.462-2.895.91a5.7 5.7 0 0 0-.975.832l-.058.065l-.018.021l-.006.007l-.002.003v.001l-.002.001a.75.75 0 0 0 .11 1.055"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(1.0000) translate(-24,-24)"><path fill="#BB8FCE" d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20m3.5-29.42V27.5h2.25a1.25 1.25 0 1 1 0 2.5H27.5v2.75a1.25 1.25 0 1 1-2.5 0V30h-8.442c-1.235 0-1.974-1.375-1.293-2.405l9.209-13.925c.902-1.364 3.026-.726 3.026.91M25 17.406V27.5h-6.675z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(1.0000) translate(-24,-24)"><path fill="#7CA022" d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4S4 12.954 4 24s8.954 20 20 20m3.5-29.42V27.5h2.25a1.25 1.25 0 1 1 0 2.5H27.5v2.75a1.25 1.25 0 1 1-2.5 0V30h-8.442c-1.235 0-1.974-1.375-1.293-2.405l9.209-13.925c.902-1.364 3.026-.726 3.026.91M25 17.406V27.5h-6.675z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#FF9500" d="M2 10a8 8 0 1 1 16 0a8 8 0 0 1-16 0m6.8-4a.5.5 0 0 0-.497.446l-.3 2.75a.5.5 0 0 0 .51.554h.017l.047-.002a38 38 0 0 1 .733-.01c.444-.003.892.004 1.076.03a1.875 1.875 0 1 1-1.939 2.694a.5.5 0 1 0-.894.448a2.875 2.875 0 1 0 2.972-4.132c-.271-.038-.8-.043-1.22-.04q-.129 0-.246.002L9.249 7H12a.5.5 0 1 0 0-1z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#27AB5E" d="M2 10a8 8 0 1 1 16 0a8 8 0 0 1-16 0m6.8-4a.5.5 0 0 0-.497.446l-.3 2.75a.5.5 0 0 0 .51.554h.017l.047-.002a38 38 0 0 1 .733-.01c.444-.003.892.004 1.076.03a1.875 1.875 0 1 1-1.939 2.694a.5.5 0 1 0-.894.448a2.875 2.875 0 1 0 2.972-4.132c-.271-.038-.8-.043-1.22-.04q-.129 0-.246.002L9.249 7H12a.5.5 0 1 0 0-1z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#96CEB4" d="M10 2a8 8 0 1 0 0 16a8 8 0 0 0 0-16m0 7.5c1.208 0 2 .88 2 2s-.792 2-2 2a2 2 0 1 1 0-4m0 5c-.862 0-1.759-.29-2.434-1.04C6.895 12.714 6.5 11.579 6.5 10c0-1.171.264-2.28.839-3.113C7.927 6.035 8.827 5.5 10 5.5c1.623 0 2.417 1.091 2.682 1.563a.5.5 0 0 1-.871.49C11.621 7.218 11.094 6.5 10 6.5c-.827 0-1.427.36-1.839.955c-.402.584-.636 1.414-.66 2.383A3 3 0 0 1 10 8.5c1.792 0 3 1.36 3 3s-1.208 3-3 3"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-10,-10)"><path fill="#27A693" d="M10 2a8 8 0 1 0 0 16a8 8 0 0 0 0-16m0 7.5c1.208 0 2 .88 2 2s-.792 2-2 2a2 2 0 1 1 0-4m0 5c-.862 0-1.759-.29-2.434-1.04C6.895 12.714 6.5 11.579 6.5 10c0-1.171.264-2.28.839-3.113C7.927 6.035 8.827 5.5 10 5.5c1.623 0 2.417 1.091 2.682 1.563a.5.5 0 0 1-.871.49C11.621 7.218 11.094 6.5 10 6.5c-.827 0-1.427.36-1.839.955c-.402.584-.636 1.414-.66 2.383A3 3 0 0 1 10 8.5c1.792 0 3 1.36 3 3s-1.208 3-3 3"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#C7947A" d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10m-10.88 5.49c.05.01.13.01.13.01v.01c.36 0 .68-.25.74-.62c.86-5.12 3.8-8.61 3.83-8.64c.19-.22.23-.53.11-.8a.75.75 0 0 0-.68-.44h-6.5c-.41 0-.75.34-.75.75s.34.75.75.75h5.01c-1.03 1.53-2.63 4.41-3.26 8.12c-.06.4.21.79.62.86"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.0000) translate(-12,-12)"><path fill="#269CD4" d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10m-10.88 5.49c.05.01.13.01.13.01v.01c.36 0 .68-.25.74-.62c.86-5.12 3.8-8.61 3.83-8.64c.19-.22.23-.53.11-.8a.75.75 0 0 0-.68-.44h-6.5c-.41 0-.75.34-.75.75s.34.75.75.75h5.01c-1.03 1.53-2.63 4.41-3.26 8.12c-.06.4.21.79.62.86"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no8": #"""
 <svg xmlns="http://www.w3.org/2000/svg"
@@ -1753,7 +1789,7 @@ let _iosIcons: [String: String] = [
 </svg>
 """#,
     "no9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#334155"/><g transform="translate(24,24) scale(2.5000) translate(-8,-8)"><path fill="#F7DC6F" d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-8.223 4.146c2.104 0 3.123-1.464 3.123-4.3c0-3.147-1.459-4.014-2.97-4.014c-1.63 0-2.871 1.02-2.871 2.73c0 1.706 1.171 2.667 2.566 2.667c1.06 0 1.7-.557 1.934-1.184h.076c.047 1.67-.475 3.023-1.834 3.023c-.71 0-1.149-.363-1.248-.72H5.258c.094.908.926 1.798 2.52 1.798Zm.118-3.972c.808 0 1.535-.528 1.535-1.594s-.668-1.676-1.56-1.676c-.838 0-1.517.616-1.517 1.659c0 1.072.708 1.61 1.54 1.61Z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff"/><g transform="translate(24,24) scale(2.5000) translate(-8,-8)"><path fill="#9377F7" d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-8.223 4.146c2.104 0 3.123-1.464 3.123-4.3c0-3.147-1.459-4.014-2.97-4.014c-1.63 0-2.871 1.02-2.871 2.73c0 1.706 1.171 2.667 2.566 2.667c1.06 0 1.7-.557 1.934-1.184h.076c.047 1.67-.475 3.023-1.834 3.023c-.71 0-1.149-.363-1.248-.72H5.258c.094.908.926 1.798 2.52 1.798Zm.118-3.972c.808 0 1.535-.528 1.535-1.594s-.668-1.676-1.56-1.676c-.838 0-1.517.616-1.517 1.659c0 1.072.708 1.61 1.54 1.61Z"/></g><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/></svg>
 """#,
     "no81": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#ffffff"></circle><circle cx="18" cy="18" r="9" fill="#000000"></circle><path fill="#ffffff" d="M13.703 20.203c0-1.406.773-2.443 1.881-3.041c-.826-.598-1.336-1.406-1.336-2.514c0-2.057 1.705-3.375 3.797-3.375c2.039 0 3.814 1.301 3.814 3.375c0 .984-.492 1.969-1.354 2.514c1.195.598 1.881 1.688 1.881 3.041c0 2.443-1.986 4.008-4.342 4.008c-2.425 0-4.341-1.652-4.341-4.008m2.742-.176c0 .896.527 1.758 1.6 1.758c1.002 0 1.6-.861 1.6-1.758c0-1.107-.633-1.758-1.6-1.758c-1.02.001-1.6.774-1.6 1.758m.334-5.097c0 .791.457 1.336 1.266 1.336c.809 0 1.283-.545 1.283-1.336c0-.756-.457-1.336-1.283-1.336c-.826 0-1.266.58-1.266 1.336"></path></svg>
@@ -1982,194 +2018,218 @@ let _iosIcons: [String: String] = [
     "项目": #"""
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="项目"><path d="M4 20h10c4 0 4-6 0-6H8c-4 0-4-6 0-6h10" fill="none" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="20" r="2" fill="#22C55E"/><circle cx="18" cy="8" r="3.5" fill="#FF6B6B"/><circle cx="18" cy="8" r="1.6" fill="#FFFFFF"/></svg>
 """#,
+    "1.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.0</text></svg>
+"""#,
     "1.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.1</text></svg>
 """#,
     "1.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.2</text></svg>
 """#,
     "1.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.3</text></svg>
 """#,
     "1.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.4</text></svg>
 """#,
     "1.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.5</text></svg>
 """#,
     "1.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.6</text></svg>
 """#,
     "1.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.7</text></svg>
 """#,
     "1.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.8</text></svg>
 """#,
     "1.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FFEAA7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">1.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F44D43"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">1.9</text></svg>
+"""#,
+    "2.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.0</text></svg>
 """#,
     "2.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.1</text></svg>
 """#,
     "2.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.2</text></svg>
 """#,
     "2.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.3</text></svg>
 """#,
     "2.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.4</text></svg>
 """#,
     "2.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.5</text></svg>
 """#,
     "2.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.6</text></svg>
 """#,
     "2.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.7</text></svg>
 """#,
     "2.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.8</text></svg>
 """#,
     "2.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#45B7D1"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">2.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E96020"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">2.9</text></svg>
+"""#,
+    "3.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.0</text></svg>
 """#,
     "3.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.1</text></svg>
 """#,
     "3.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.2</text></svg>
 """#,
     "3.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.3</text></svg>
 """#,
     "3.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.4</text></svg>
 """#,
     "3.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.5</text></svg>
 """#,
     "3.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.6</text></svg>
 """#,
     "3.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.7</text></svg>
 """#,
     "3.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.8</text></svg>
 """#,
     "3.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF6B6B"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">3.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C48021"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">3.9</text></svg>
+"""#,
+    "4.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.0</text></svg>
 """#,
     "4.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.1</text></svg>
 """#,
     "4.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.2</text></svg>
 """#,
     "4.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.3</text></svg>
 """#,
     "4.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.4</text></svg>
 """#,
     "4.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.5</text></svg>
 """#,
     "4.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.6</text></svg>
 """#,
     "4.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.7</text></svg>
 """#,
     "4.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.8</text></svg>
 """#,
     "4.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#BB8FCE"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">4.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#7CA022"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">4.9</text></svg>
+"""#,
+    "5.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.0</text></svg>
 """#,
     "5.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.1</text></svg>
 """#,
     "5.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.2</text></svg>
 """#,
     "5.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.3</text></svg>
 """#,
     "5.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.4</text></svg>
 """#,
     "5.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.5</text></svg>
 """#,
     "5.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.6</text></svg>
 """#,
     "5.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.7</text></svg>
 """#,
     "5.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.8</text></svg>
 """#,
     "5.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FF9500"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">5.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27AB5E"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">5.9</text></svg>
+"""#,
+    "6.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.0</text></svg>
 """#,
     "6.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.1</text></svg>
 """#,
     "6.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.2</text></svg>
 """#,
     "6.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.3</text></svg>
 """#,
     "6.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.4</text></svg>
 """#,
     "6.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.5</text></svg>
 """#,
     "6.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.6</text></svg>
 """#,
     "6.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.7</text></svg>
 """#,
     "6.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.8</text></svg>
 """#,
     "6.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#96CEB4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">6.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#27A693"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">6.9</text></svg>
+"""#,
+    "7.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.0</text></svg>
 """#,
     "7.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.1</text></svg>
 """#,
     "7.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.2</text></svg>
 """#,
     "7.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.3</text></svg>
 """#,
     "7.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.4</text></svg>
 """#,
     "7.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.5</text></svg>
 """#,
     "7.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.6</text></svg>
 """#,
     "7.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.7</text></svg>
 """#,
     "7.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.8</text></svg>
 """#,
     "7.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#C7947A"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">7.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#269CD4"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">7.9</text></svg>
+"""#,
+    "8.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.0</text></svg>
 """#,
     "8.1": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.1</text></svg>
@@ -2198,32 +2258,35 @@ let _iosIcons: [String: String] = [
     "8.9": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#000000" stroke="#ffffff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">8.9</text></svg>
 """#,
+    "9.0": #"""
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.0</text></svg>
+"""#,
     "9.1": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.1</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.1</text></svg>
 """#,
     "9.2": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.2</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.2</text></svg>
 """#,
     "9.3": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.3</text></svg>
 """#,
     "9.4": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.4</text></svg>
 """#,
     "9.5": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.5</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.5</text></svg>
 """#,
     "9.6": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.6</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.6</text></svg>
 """#,
     "9.7": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.7</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.7</text></svg>
 """#,
     "9.8": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.8</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.8</text></svg>
 """#,
     "9.9": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#334155" font-weight="300">9.9</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#9377F7"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="300">9.9</text></svg>
 """#,
     "字母a": #"""
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#ED4A8C"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">a</text></svg>

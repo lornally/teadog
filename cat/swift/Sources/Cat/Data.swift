@@ -1515,82 +1515,82 @@ let _macosIcons: [String: String] = [
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#000000" font-weight="300">9.9</text></svg>
 """#,
     "字母a": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">a</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#ED4A8C"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">a</text></svg>
 """#,
     "字母b": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">b</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#F3496A"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">b</text></svg>
 """#,
     "字母c": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">c</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#F44D43"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">c</text></svg>
 """#,
     "字母d": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">d</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E96020"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">d</text></svg>
 """#,
     "字母e": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">e</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#D47421"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">e</text></svg>
 """#,
     "字母f": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">f</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#C48021"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">f</text></svg>
 """#,
     "字母g": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">g</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#B58921"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">g</text></svg>
 """#,
     "字母h": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">h</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#A69021"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">h</text></svg>
 """#,
     "字母i": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">i</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#959722"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">i</text></svg>
 """#,
     "字母j": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">j</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#7CA022"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">j</text></svg>
 """#,
     "字母k": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">k</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#4BAA22"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">k</text></svg>
 """#,
     "字母l": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">l</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27AB5E"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M21 11 V27.5 C21 32 23 33.5 26 33.5 H29" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 """#,
     "字母m": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">m</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A87F"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">m</text></svg>
 """#,
     "字母n": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">n</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A693"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">n</text></svg>
 """#,
     "字母o": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">o</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A4A3"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="24" cy="24.5" rx="8.4" ry="8" fill="none" stroke="#fff" stroke-width="3.2"/></svg>
 """#,
     "字母p": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">p</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A2B1"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">p</text></svg>
 """#,
     "字母q": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">q</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#269FC1"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">q</text></svg>
 """#,
     "字母r": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">r</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#269CD4"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">r</text></svg>
 """#,
     "字母s": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">s</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#2495F2"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">s</text></svg>
 """#,
     "字母t": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">t</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#588CF7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">t</text></svg>
 """#,
     "字母u": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">u</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#7882F7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">u</text></svg>
 """#,
     "字母v": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">v</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#9377F7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">v</text></svg>
 """#,
     "字母w": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">w</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#AE67F3"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">w</text></svg>
 """#,
     "字母x": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">x</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#C35EDF"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">x</text></svg>
 """#,
     "字母y": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">y</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#D556C6"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">y</text></svg>
 """#,
     "字母z": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">z</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E34FAA"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">z</text></svg>
 """#,
 ]
 
@@ -2234,82 +2234,82 @@ let _iosIcons: [String: String] = [
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#F7DC6F"/><text x="24" y="32" text-anchor="middle" font-size="22" fill="#000000" font-weight="300">9.9</text></svg>
 """#,
     "字母a": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">a</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#ED4A8C"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">a</text></svg>
 """#,
     "字母b": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">b</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#F3496A"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">b</text></svg>
 """#,
     "字母c": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">c</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#F44D43"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">c</text></svg>
 """#,
     "字母d": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">d</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E96020"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">d</text></svg>
 """#,
     "字母e": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">e</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#D47421"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">e</text></svg>
 """#,
     "字母f": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">f</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#C48021"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">f</text></svg>
 """#,
     "字母g": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">g</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#B58921"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">g</text></svg>
 """#,
     "字母h": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">h</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#A69021"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">h</text></svg>
 """#,
     "字母i": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">i</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#959722"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">i</text></svg>
 """#,
     "字母j": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">j</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#7CA022"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">j</text></svg>
 """#,
     "字母k": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">k</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#4BAA22"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">k</text></svg>
 """#,
     "字母l": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">l</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27AB5E"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><path d="M21 11 V27.5 C21 32 23 33.5 26 33.5 H29" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 """#,
     "字母m": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">m</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A87F"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">m</text></svg>
 """#,
     "字母n": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">n</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A693"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">n</text></svg>
 """#,
     "字母o": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">o</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A4A3"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="24" cy="24.5" rx="8.4" ry="8" fill="none" stroke="#fff" stroke-width="3.2"/></svg>
 """#,
     "字母p": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">p</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#27A2B1"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">p</text></svg>
 """#,
     "字母q": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">q</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#269FC1"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">q</text></svg>
 """#,
     "字母r": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">r</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#269CD4"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">r</text></svg>
 """#,
     "字母s": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">s</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#2495F2"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">s</text></svg>
 """#,
     "字母t": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">t</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#588CF7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">t</text></svg>
 """#,
     "字母u": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">u</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#7882F7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">u</text></svg>
 """#,
     "字母v": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">v</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#9377F7"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">v</text></svg>
 """#,
     "字母w": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">w</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#AE67F3"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">w</text></svg>
 """#,
     "字母x": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">x</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#C35EDF"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">x</text></svg>
 """#,
     "字母y": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">y</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#D556C6"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">y</text></svg>
 """#,
     "字母z": #"""
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#A9C7FF"/><text x="24" y="31" text-anchor="middle" font-size="28" fill="#000000" font-weight="300">z</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#E34FAA"/><circle cx="24" cy="24" r="20" fill="none" stroke="#fff" stroke-width="2"/><text x="24" y="32" text-anchor="middle" font-size="30" fill="#fff" font-weight="300">z</text></svg>
 """#,
 ]
 
